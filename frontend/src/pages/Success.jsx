@@ -28,24 +28,8 @@ export default function Success() {
   return (
     <section className="success-page">
       <div className="container">
-        <div className="success-page__icon">✦</div>
-        <h1 className="success-page__title">Thank you.</h1>
 
-        <p className="success-page__sub">
-          Thank you for sharing your experience with The Synexis Project.
-          This kind of contribution is exactly what makes serious precognition research possible.
-        </p>
-
-        <p style={{ fontSize: '0.92rem', color: 'var(--grey-lt)', maxWidth: '480px', margin: '0 auto 2.5rem', lineHeight: 1.8 }}>
-          Your submission is fully anonymous unless you provided contact information.
-          A member of the research team may reach out if your experience is selected for follow-up inquiry.
-          Learn more about The Synexis Project at{' '}
-          <a href="https://synexisproject.org" target="_blank" rel="noreferrer" style={{ color: 'var(--violet)' }}>
-            synexisproject.org
-          </a>.
-        </p>
-
-        <div className="response-code-box" style={{ marginBottom: '2rem' }}>
+        <div className="response-code-box" style={{ marginBottom: '1.5rem' }}>
           <p className="response-code-box__label">Your response code</p>
           <p className="response-code-box__code">{response_code}</p>
           <p className="response-code-box__ts">
@@ -59,13 +43,29 @@ export default function Success() {
           </p>
         </div>
 
+        <p style={{
+          fontFamily: 'var(--font-mono)',
+          fontSize: '0.82rem',
+          color: '#e05c5c',
+          fontWeight: 600,
+          textAlign: 'center',
+          marginBottom: '1.5rem',
+          padding: '0.75rem 1rem',
+          border: '1px solid rgba(224,92,92,0.3)',
+          borderRadius: '4px',
+          background: 'rgba(224,92,92,0.06)',
+          letterSpacing: '0.04em',
+        }}>
+          Please screenshot and save your response code. You will need it to link a future event to this submission.
+        </p>
+
         <div style={{
           background: 'var(--dark)',
           border: '1px solid var(--border)',
           borderRadius: '8px',
           padding: '2rem',
           maxWidth: '420px',
-          margin: '0 auto 2.5rem',
+          margin: '0 auto 2rem',
           display: 'flex',
           flexDirection: 'column',
           alignItems: 'center',
@@ -89,19 +89,24 @@ export default function Success() {
             level="M"
           />
           <p style={{ fontSize: '0.75rem', color: 'var(--grey)', textAlign: 'center', lineHeight: 1.6 }}>
-            This QR code contains your response code, submission ID, and RFC 3161 timestamp data.
-            Scan it to preserve a portable record of your cryptographic proof of submission.
+            This QR code contains your response code, submission ID, and RFC 3161 timestamp data. Scan it to preserve a portable record of your cryptographic proof of submission.
           </p>
         </div>
 
-        <p style={{
-          fontFamily: 'var(--font-mono)',
-          fontSize: '0.72rem',
-          color: 'var(--grey)',
-          marginBottom: '2.5rem',
-          letterSpacing: '0.04em'
-        }}>
-          Save your response code. If a related event occurs, use it to submit a follow-up and complete your provenance chain.
+        <div className="success-page__icon">✦</div>
+        <h1 className="success-page__title">Thank you.</h1>
+
+        <p className="success-page__sub">
+          Thank you for sharing your experience with The Synexis Project.
+          This kind of contribution is exactly what makes serious precognition research possible.
+        </p>
+
+        <p style={{ fontSize: '0.92rem', color: 'var(--grey-lt)', maxWidth: '480px', margin: '0 auto 2.5rem', lineHeight: 1.8 }}>
+          Your submission is fully anonymous unless you provided contact information.
+          Learn more about The Synexis Project at{' '}
+          <a href="https://synexisproject.org" target="_blank" rel="noreferrer" style={{ color: 'var(--violet)' }}>
+            synexisproject.org
+          </a>.
         </p>
 
         <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
