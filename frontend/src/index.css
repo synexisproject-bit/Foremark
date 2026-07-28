@@ -516,3 +516,26 @@ button {
   .header__nav { display: none; }
   .footer__inner { flex-direction: column; text-align: center; }
 }
+
+/* ── Mobile optimizations ── */
+@media (max-width: 768px) {
+  .hero { padding: 3rem 0 2.5rem; }
+  .hero__before { font-size: clamp(4rem, 18vw, 7rem); }
+  .form-card { padding: 1.25rem; }
+  .field__row { grid-template-columns: 1fr; }
+  .scale-group { gap: 0.35rem; }
+  .scale-btn { padding: 0.5rem 0.25rem; font-size: 0.85rem; }
+  .step-progress { flex-wrap: wrap; }
+  .form-nav { gap: 0.75rem; }
+  .form-nav button { flex: 1; }
+  .response-code-box__code { font-size: 1.4rem; letter-spacing: 0.06em; }
+  .what__grid { grid-template-columns: 1fr; gap: 1.5rem; }
+  .proof__inner { padding: 1.5rem; }
+  .btn-primary, .btn-ghost { padding: 0.85rem 1.25rem; width: 100%; text-align: center; }
+  .hero__actions { flex-direction: column; align-items: center; }
+  .hero__actions a { width: 100%; text-align: center; }
+}
+
+/* ── Safe area for notched phones ── */
+.header { padding-left: max(1.5rem, env(safe-area-inset-left)); padding-right: max(1.5rem, env(safe-area-inset-right)); }
+.footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
