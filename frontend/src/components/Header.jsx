@@ -2,11 +2,11 @@ import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 
 const LANGUAGES = [
-  { code: 'en', label: 'EN', name: 'English' },
-  { code: 'es', label: 'ES', name: 'Español' },
-  { code: 'ja', label: 'JP', name: '日本語' },
-  { code: 'id', label: 'ID', name: 'Indonesia' },
-  { code: 'tl', label: 'TL', name: 'Tagalog' },
+  { code: 'en', label: 'EN', name: 'English', flag: '🇺🇸' },
+  { code: 'es', label: 'ES', name: 'Español', flag: '🇪🇸' },
+  { code: 'ja', label: 'JP', name: '日本語', flag: '🇯🇵' },
+  { code: 'id', label: 'ID', name: 'Indonesia', flag: '🇮🇩' },
+  { code: 'tl', label: 'TL', name: 'Tagalog', flag: '🇵🇭' },
 ]
 
 export default function Header() {
@@ -44,7 +44,7 @@ export default function Header() {
                     transition: 'all 0.15s'
                   }}
                 >
-                  {lang.label}
+                  {lang.flag} {lang.label}
                 </button>
               ))}
             </div>
