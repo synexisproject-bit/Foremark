@@ -1,0 +1,34 @@
+{
+  "nav": { "record": "Catat Pengalaman", "followup": "Kirim Tindak Lanjut", "about": "Tentang", "contact": "Kontak" },
+  "hero": { "eyebrow": "Foremark · The Synexis Project", "tagline": "Catat persepsimu sebelum dunia mengonfirmasinya." },
+  "submit": {
+    "title": "Catat pengalaman",
+    "sub": "Semua kiriman menerima stempel waktu kriptografi sebelum ditinjau.",
+    "steps": ["Persetujuan", "Pengalaman", "Waktu", "Kejadian", "Verifikasi", "Tentang kamu"],
+    "continue": "Lanjutkan", "back": "Kembali", "submit": "Kirim pengalaman", "submitting": "Mengirim...",
+    "narrative_label": "Tolong ceritakan pengalamanmu dengan detail sebanyak mungkin.",
+    "narrative_hint": "Sertakan gambaran, emosi, detail indrawi, dan apa pun yang terasa penting. Jangan sertakan nama, alamat, atau informasi yang dapat mengidentifikasi seseorang.",
+    "narrative_placeholder": "Ceritakan apa yang kamu alami...",
+    "consent_checkbox": "Saya telah membaca dan memahami formulir persetujuan ini dan setuju untuk berpartisipasi dalam Arsip Pengalaman Prekognitif Foremark.",
+    "error_consent": "Persetujuan diperlukan untuk mengirim.",
+    "error_narrative": "Harap berikan deskripsi minimal 20 karakter.",
+    "error_generic": "Pengiriman gagal. Silakan coba lagi."
+  },
+  "success": {
+    "your_code": "Kode respons kamu", "timestamped": "Distempel pada", "verified": "Terverifikasi RFC 3161 · FreeTSA.org",
+    "submission_id": "ID kiriman", "qr_label": "Bukti kriptografi — pindai untuk menyimpan",
+    "qr_hint": "Kode QR ini berisi kode respons dan stempel waktu RFC 3161 kamu. Pindai dengan kamera ponselmu untuk menyimpan catatan bukti yang portabel.",
+    "ack_required": "Tindakan diperlukan sebelum melanjutkan", "ack_done": "Kode respons tersimpan",
+    "ack_label": "Saya telah menyimpan kode respons saya dengan mengambil tangkapan layar, memindai kode QR, atau menuliskannya. Saya memahami bahwa tanpa kode ini saya tidak dapat menghubungkan kejadian masa depan dengan kiriman ini.",
+    "thank_you": "Terima kasih.", "sub": "Terima kasih telah berbagi pengalamanmu dengan The Synexis Project. Kontribusi seperti ini membuat penelitian prekognisi serius menjadi mungkin.",
+    "anonymous": "Kiriman kamu sepenuhnya anonim.", "return_home": "Kembali ke beranda", "submit_followup": "Kirim Tindak Lanjut"
+  },
+  "followup": {
+    "title": "Kirim tindak lanjut", "sub": "Jika kejadian terkait telah terjadi, hubungkan ke kiriman asli kamu menggunakan kode respons.",
+    "code_label": "Kode respons", "code_placeholder": "FM-YYYYMM-XXXX",
+    "verify": "Verifikasi kode", "verifying": "Memverifikasi...", "error_code": "Kode respons tidak ditemukan. Harap periksa dan coba lagi.",
+    "verified_label": "Kode terverifikasi · Kiriman asli:", "submit": "Kirim tindak lanjut", "submitting": "Mengirim...",
+    "recorded": "Tindak lanjut tercatat.", "recorded_sub": "Tindak lanjutmu telah distempel waktu. Rantai provenance T1 ke T2 kini lengkap."
+  },
+  "footer": { "copy": "The Synexis Project · Foremark adalah inisiatif Synexis Project" }
+}

@@ -1,0 +1,34 @@
+{
+  "nav": { "record": "体験を記録する", "followup": "フォローアップを送信", "about": "について", "contact": "お問い合わせ" },
+  "hero": { "eyebrow": "Foremark · The Synexis Project", "tagline": "世界が確認する前に、あなたの知覚を記録してください。" },
+  "submit": {
+    "title": "体験を記録する",
+    "sub": "すべての提出物は、審査前に暗号タイムスタンプを受け取ります。",
+    "steps": ["同意", "体験", "時間", "出来事", "確認", "あなたについて"],
+    "continue": "続ける", "back": "戻る", "submit": "体験を送信する", "submitting": "送信中...",
+    "narrative_label": "できるだけ詳しく体験を説明してください。",
+    "narrative_hint": "イメージ、感情、感覚的な詳細、重要と感じたことを含めてください。名前、住所、個人を特定できる情報は含めないでください。",
+    "narrative_placeholder": "体験したことを説明してください...",
+    "consent_checkbox": "この同意書を読んで理解し、Foremark予知体験アーカイブへの参加に同意します。",
+    "error_consent": "送信には同意が必要です。",
+    "error_narrative": "20文字以上の説明を入力してください。",
+    "error_generic": "送信に失敗しました。もう一度お試しください。"
+  },
+  "success": {
+    "your_code": "あなたの応答コード", "timestamped": "タイムスタンプ", "verified": "RFC 3161 検証済み · FreeTSA.org",
+    "submission_id": "送信ID", "qr_label": "暗号証明 — スキャンして保存",
+    "qr_hint": "このQRコードには応答コードとRFC 3161タイムスタンプが含まれています。スマートフォンのカメラでスキャンして保存してください。",
+    "ack_required": "続行前にアクションが必要です", "ack_done": "応答コードを保存しました",
+    "ack_label": "スクリーンショット、QRコードのスキャン、または書き留めることで応答コードを保存しました。このコードがないと、将来の出来事をこの送信に関連付けることができないことを理解しています。",
+    "thank_you": "ありがとうございます。", "sub": "The Synexis Projectと体験を共有していただきありがとうございます。このような貢献が真剣な予知研究を可能にします。",
+    "anonymous": "あなたの送信は完全に匿名です。", "return_home": "ホームに戻る", "submit_followup": "フォローアップを送信"
+  },
+  "followup": {
+    "title": "フォローアップを送信する", "sub": "関連する出来事が発生した場合、応答コードを使用して元の送信に関連付けてください。",
+    "code_label": "応答コード", "code_placeholder": "FM-YYYYMM-XXXX",
+    "verify": "コードを確認", "verifying": "確認中...", "error_code": "応答コードが見つかりません。確認してもう一度お試しください。",
+    "verified_label": "コード確認済み · 元の送信:", "submit": "フォローアップを送信", "submitting": "送信中...",
+    "recorded": "フォローアップを記録しました。", "recorded_sub": "フォローアップにタイムスタンプが付きました。T1からT2への証明チェーンが完成しました。"
+  },
+  "footer": { "copy": "The Synexis Project · ForemarkはSynexis Projectのイニシアチブです" }
+}

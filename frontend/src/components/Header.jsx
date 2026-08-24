@@ -1,6 +1,18 @@
 import { Link } from 'react-router-dom'
+import { useTranslation } from 'react-i18next'
+
+const LANGUAGES = [
+  { code: 'en', label: 'EN', name: 'English' },
+  { code: 'es', label: 'ES', name: 'Español' },
+  { code: 'ja', label: 'JP', name: '日本語' },
+  { code: 'id', label: 'ID', name: 'Indonesia' },
+  { code: 'tl', label: 'TL', name: 'Tagalog' },
+]
 
 export default function Header() {
+  const { t, i18n } = useTranslation()
+  const current = i18n.language?.slice(0, 2) || 'en'
+
   return (
     <header className="header">
       <div className="container--wide">
@@ -9,10 +21,33 @@ export default function Header() {
             Foremark<span>.</span>
           </Link>
           <nav className="header__nav">
-            <Link to="/submit">Record an Experience</Link>
-            <Link to="/followup">Submit Follow-up</Link>
-            <Link to="/about">About</Link>
-            <Link to="/contact">Contact</Link>
+            <Link to="/submit">{t('nav.record')}</Link>
+            <Link to="/followup">{t('nav.followup')}</Link>
+            <Link to="/about">{t('nav.about')}</Link>
+            <Link to="/contact">{t('nav.contact')}</Link>
+            <div style={{ display: 'flex', gap: '0.35rem', alignItems: 'center', marginLeft: '0.5rem', borderLeft: '1px solid var(--border)', paddingLeft: '1rem' }}>
+              {LANGUAGES.map(lang => (
+                <button
+                  key={lang.code}
+                  onClick={() => i18n.changeLanguage(lang.code)}
+                  title={lang.name}
+                  style={{
+                    border: 'none',
+                    padding: '0.2rem 0.4rem',
+                    fontFamily: 'var(--font-mono)',
+                    fontSize: '0.65rem',
+                    letterSpacing: '0.08em',
+                    cursor: 'pointer',
+                    borderRadius: '3px',
+                    color: current === lang.code ? 'var(--white)' : 'var(--grey)',
+                    background: current === lang.code ? 'rgba(139,124,248,0.15)' : 'transparent',
+                    transition: 'all 0.15s'
+                  }}
+                >
+                  {lang.label}
+                </button>
+              ))}
+            </div>
           </nav>
         </div>
       </div>

@@ -1,0 +1,34 @@
+{
+  "nav": { "record": "Itala ang Karanasan", "followup": "Mag-submit ng Follow-up", "about": "Tungkol", "contact": "Makipag-ugnayan" },
+  "hero": { "eyebrow": "Foremark · The Synexis Project", "tagline": "Itala ang iyong mga perception bago pa kumpirmahin ng mundo." },
+  "submit": {
+    "title": "Itala ang karanasan",
+    "sub": "Lahat ng submission ay tumatanggap ng cryptographic timestamp bago suriin.",
+    "steps": ["Pahintulot", "Karanasan", "Oras", "Pangyayari", "Pagpapatunay", "Tungkol sa iyo"],
+    "continue": "Magpatuloy", "back": "Bumalik", "submit": "I-submit ang karanasan", "submitting": "Isinusumite...",
+    "narrative_label": "Mangyaring ilarawan ang iyong karanasan nang may maraming detalye hangga't maaari.",
+    "narrative_hint": "Isama ang mga imahe, emosyon, pandamdam na detalye, at anumang tila mahalaga. Huwag isama ang mga pangalan, address, o personal na impormasyon.",
+    "narrative_placeholder": "Ilarawan ang iyong naranasan...",
+    "consent_checkbox": "Nabasa at naintindihan ko ang form na ito ng pahintulot at sumasang-ayon akong lumahok sa Foremark Precognitive Experience Archive.",
+    "error_consent": "Kailangan ang pahintulot para mag-submit.",
+    "error_narrative": "Mangyaring magbigay ng paglalarawan na may hindi bababa sa 20 na karakter.",
+    "error_generic": "Nabigo ang pagsusumite. Mangyaring subukan muli."
+  },
+  "success": {
+    "your_code": "Ang iyong response code", "timestamped": "Naka-timestamp noong", "verified": "Na-verify ng RFC 3161 · FreeTSA.org",
+    "submission_id": "Submission ID", "qr_label": "Cryptographic na patunay — i-scan para i-save",
+    "qr_hint": "Ang QR code na ito ay naglalaman ng iyong response code at RFC 3161 timestamp. I-scan ito gamit ang camera ng iyong telepono para i-save ang portable na rekord ng patunay.",
+    "ack_required": "Kailangan ng aksyon bago magpatuloy", "ack_done": "Na-save ang response code",
+    "ack_label": "Na-save ko na ang aking response code sa pamamagitan ng screenshot, pag-scan ng QR code, o pagsulat nito. Naiintindihan ko na kung wala ang code na ito, hindi ko maaaring iugnay ang isang hinaharap na pangyayari sa submission na ito.",
+    "thank_you": "Salamat.", "sub": "Salamat sa pagbabahagi ng iyong karanasan sa The Synexis Project. Ang ganitong uri ng kontribusyon ang nagpapahintulot sa seryosong pananaliksik sa precognition.",
+    "anonymous": "Ang iyong submission ay ganap na anonymous.", "return_home": "Bumalik sa tahanan", "submit_followup": "Mag-submit ng Follow-up"
+  },
+  "followup": {
+    "title": "Mag-submit ng follow-up", "sub": "Kung naganap na ang isang kaugnay na pangyayari, iugnay ito sa iyong orihinal na submission gamit ang iyong response code.",
+    "code_label": "Response code", "code_placeholder": "FM-YYYYMM-XXXX",
+    "verify": "I-verify ang code", "verifying": "Bine-verify...", "error_code": "Hindi nahanap ang response code. Mangyaring suriin at subukan muli.",
+    "verified_label": "Na-verify ang code · Orihinal na submission:", "submit": "I-submit ang follow-up", "submitting": "Isinusumite...",
+    "recorded": "Naitala ang follow-up.", "recorded_sub": "Ang iyong follow-up ay naka-timestamp na. Kumpleto na ang T1 hanggang T2 na provenance chain."
+  },
+  "footer": { "copy": "The Synexis Project · Ang Foremark ay isang inisyatiba ng Synexis Project" }
+}

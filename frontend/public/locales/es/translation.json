@@ -1,0 +1,34 @@
+{
+  "nav": { "record": "Registrar una experiencia", "followup": "Enviar seguimiento", "about": "Acerca de", "contact": "Contacto" },
+  "hero": { "eyebrow": "Foremark · The Synexis Project", "tagline": "Registra tus percepciones antes de que el mundo las confirme." },
+  "submit": {
+    "title": "Registrar una experiencia",
+    "sub": "Todos los envíos reciben una marca de tiempo criptográfica antes de la revisión.",
+    "steps": ["Consentimiento", "Experiencia", "Tiempo", "Evento", "Verificación", "Sobre ti"],
+    "continue": "Continuar", "back": "Atrás", "submit": "Enviar experiencia", "submitting": "Enviando...",
+    "narrative_label": "Por favor, describe tu experiencia con el mayor detalle posible.",
+    "narrative_hint": "Incluye imágenes, emociones, detalles sensoriales y todo lo que te pareció significativo. No incluyas nombres, direcciones ni información personal identificable.",
+    "narrative_placeholder": "Describe lo que experimentaste...",
+    "consent_checkbox": "He leído y comprendido este formulario de consentimiento y acepto participar en el Archivo de Experiencias Precognitivas de Foremark.",
+    "error_consent": "Se requiere consentimiento para enviar.",
+    "error_narrative": "Por favor proporciona una descripción de al menos 20 caracteres.",
+    "error_generic": "Error al enviar. Por favor inténtalo de nuevo."
+  },
+  "success": {
+    "your_code": "Tu código de respuesta", "timestamped": "Sellado el", "verified": "Verificado RFC 3161 · FreeTSA.org",
+    "submission_id": "ID de envío", "qr_label": "Prueba criptográfica — escanea para guardar",
+    "qr_hint": "Este código QR contiene tu código de respuesta y marca de tiempo RFC 3161. Escanéalo con la cámara de tu teléfono para guardar un registro de prueba portátil.",
+    "ack_required": "Acción requerida antes de continuar", "ack_done": "Código de respuesta guardado",
+    "ack_label": "He guardado mi código de respuesta tomando una captura de pantalla, escaneando el código QR o escribiéndolo. Entiendo que sin este código no puedo vincular un evento futuro a este envío.",
+    "thank_you": "Gracias.", "sub": "Gracias por compartir tu experiencia con The Synexis Project. Este tipo de contribución es lo que hace posible la investigación seria sobre precognición.",
+    "anonymous": "Tu envío es completamente anónimo.", "return_home": "Volver al inicio", "submit_followup": "Enviar seguimiento"
+  },
+  "followup": {
+    "title": "Enviar un seguimiento", "sub": "Si ha ocurrido un evento relacionado, vincúlalo a tu envío original usando tu código de respuesta.",
+    "code_label": "Código de respuesta", "code_placeholder": "FM-AAAAMM-XXXX",
+    "verify": "Verificar código", "verifying": "Verificando...", "error_code": "Código de respuesta no encontrado. Por favor verifica e inténtalo de nuevo.",
+    "verified_label": "Código verificado · Envío original:", "submit": "Enviar seguimiento", "submitting": "Enviando...",
+    "recorded": "Seguimiento registrado.", "recorded_sub": "Tu seguimiento ha sido sellado con una marca de tiempo. La cadena de procedencia T1 a T2 está completa."
+  },
+  "footer": { "copy": "The Synexis Project · Foremark es una iniciativa de Synexis Project" }
+}

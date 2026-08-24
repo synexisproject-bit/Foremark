@@ -1,0 +1,34 @@
+{
+  "nav": { "record": "Record an Experience", "followup": "Submit Follow-up", "about": "About", "contact": "Contact" },
+  "hero": { "eyebrow": "Foremark · The Synexis Project", "tagline": "Record your perceptions before the world confirms them." },
+  "submit": {
+    "title": "Record an experience",
+    "sub": "All submissions are cryptographically timestamped before review.",
+    "steps": ["Consent", "Experience", "Timing", "Event", "Verification", "About you"],
+    "continue": "Continue", "back": "Back", "submit": "Submit experience", "submitting": "Submitting...",
+    "narrative_label": "Please describe your experience in as much detail as possible.",
+    "narrative_hint": "Include imagery, emotions, sensory details, and anything that felt significant. Do not include names, addresses, or personally identifying information.",
+    "narrative_placeholder": "Describe what you experienced...",
+    "consent_checkbox": "I have read and understood this consent form and agree to participate in the Foremark Precognitive Experience Archive.",
+    "error_consent": "Consent is required to submit.",
+    "error_narrative": "Please provide a description of at least 20 characters.",
+    "error_generic": "Submission failed. Please try again."
+  },
+  "success": {
+    "your_code": "Your response code", "timestamped": "Timestamped", "verified": "RFC 3161 verified · FreeTSA.org",
+    "submission_id": "Submission ID", "qr_label": "Cryptographic proof — scan to save",
+    "qr_hint": "This QR code contains your response code and RFC 3161 timestamp. Scan it with your phone camera to save a portable proof record.",
+    "ack_required": "Action required before continuing", "ack_done": "Response code saved",
+    "ack_label": "I have saved my response code by screenshotting this page, scanning the QR code, or writing it down. I understand that without this code I cannot link a future event to this submission.",
+    "thank_you": "Thank you.", "sub": "Thank you for sharing your experience with The Synexis Project. This kind of contribution is exactly what makes serious precognition research possible.",
+    "anonymous": "Your submission is fully anonymous.", "return_home": "Return home", "submit_followup": "Submit Follow-up"
+  },
+  "followup": {
+    "title": "Submit a follow-up", "sub": "If a related event has occurred, link it to your original submission using your response code.",
+    "code_label": "Response code", "code_placeholder": "FM-YYYYMM-XXXX",
+    "verify": "Verify code", "verifying": "Verifying...", "error_code": "Response code not found. Please check and try again.",
+    "verified_label": "Code verified · Original submission:", "submit": "Submit follow-up", "submitting": "Submitting...",
+    "recorded": "Follow-up recorded.", "recorded_sub": "Your follow-up has been timestamped. The T1 to T2 provenance chain is now complete."
+  },
+  "footer": { "copy": "The Synexis Project · Foremark is a Synexis Project initiative" }
+}
