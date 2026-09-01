@@ -1,34 +1,301 @@
 {
-  "nav": { "record": "体験を記録する", "followup": "フォローアップを送信", "about": "について", "contact": "お問い合わせ" },
-  "hero": { "eyebrow": "Foremark · The Synexis Project", "tagline": "世界が確認する前に、あなたの知覚を記録してください。" },
+  "nav": {
+    "record": "体験を記録する",
+    "followup": "フォローアップを送信",
+    "about": "について",
+    "contact": "お問い合わせ"
+  },
+  "hero": {
+    "eyebrow": "Foremark · The Synexis Project",
+    "tagline": "世界が確認する前に、あなたの知覚を記録してください。"
+  },
   "submit": {
     "title": "体験を記録する",
     "sub": "すべての提出物は、審査前に暗号タイムスタンプを受け取ります。",
-    "steps": ["同意", "体験", "時間", "出来事", "確認", "あなたについて"],
-    "continue": "続ける", "back": "戻る", "submit": "体験を送信する", "submitting": "送信中...",
-    "narrative_label": "できるだけ詳しく体験を説明してください。",
-    "narrative_hint": "イメージ、感情、感覚的な詳細、重要と感じたことを含めてください。名前、住所、個人を特定できる情報は含めないでください。",
-    "narrative_placeholder": "体験したことを説明してください...",
-    "consent_checkbox": "この同意書を読んで理解し、Foremark予知体験アーカイブへの参加に同意します。",
+    "steps": [
+      "同意",
+      "体験",
+      "時間・場所",
+      "出来事",
+      "確認",
+      "あなたについて"
+    ],
+    "continue": "続ける",
+    "back": "戻る",
+    "submit": "体験を送信する",
+    "submitting": "送信中...",
+    "consent": {
+      "section_title": "同意と参加",
+      "study_title": "Foremark 予知体験アーカイブ",
+      "pi": "Joseph C. Tulloss, The Synexis Project",
+      "purpose_heading": "目的",
+      "purpose_text": "この研究は、夢、覚醒時のビジョン、身体的印象、感情的な予知など、前兆となる体験を収集し、人間の予知に関する科学的研究を支援することを目的としています。参加には18歳以上であることが必要です。",
+      "procedures_heading": "手順",
+      "procedures_text": "参加には約10〜15分かかります。まず体験のカテゴリを選択し、次にご自身の言葉で体験を説明していただきます。その後、タイミング、場所、特性、関連する結果について構造化された質問に回答します。一部の質問は体験の種類によって異なります。関連する出来事が起きる前に作成した資料（個人を特定できる情報を含まないもの）を任意でアップロードできます。",
+      "procedures_note": "回答や提出資料に個人を特定できる情報を含めない場合、提出は完全に匿名となります。あなたの記録とあなたを結びつける識別子は応答コードのみです。",
+      "timestamp_heading": "暗号タイムスタンプ",
+      "timestamp_text": "すべての提出物は、審査が行われる前の受信時に、信頼できる第三者タイムスタンプ局からRFC 3161暗号タイムスタンプを受け取ります。これにより、あなたの提出物が関連する出来事が公に知られる前に存在していたことの検証可能な証明が確立されます。",
+      "data_heading": "データの扱い",
+      "data_text": "あなたのデータは、The Synexis Projectによる将来の研究のために無期限に保管されます。匿名化されたデータは、Institute of Noetic Sciencesなどの研究パートナーと共有される場合があります。共有されるデータセットに個人を特定できる情報は含まれません。",
+      "confidentiality_heading": "機密保持",
+      "confidentiality_text": "あなたの情報は暗号化されたアクセス制御されたシステムに保存されます。個人情報を保護するための最大限の努力をしていますが、あらゆるデジタルデータ収集システムには機密性が失われる最小限のリスクが存在します。",
+      "risks_heading": "リスク",
+      "risks_text": "リスクは最小限です。主なリスクは機密性が失われる可能性です。予知体験を説明することに関連する既知の心理的リスクはありませんが、重要な体験を振り返ることで感情が刺激される場合があります。",
+      "benefits_heading": "利益",
+      "benefits_text": "参加から個人的に利益を得ることもそうでない場合もあります。体験を提供することで、予知現象の科学的理解の発展に貢献できます。",
+      "costs_heading": "費用",
+      "costs_text": "参加に費用はかかりません。",
+      "data_use_heading": "データ利用と研究パートナーシップ",
+      "data_use_text": "参加に同意することで、The Synexis Projectが将来の研究、研究パートナーとの協力、または集約された調査結果の公開報告のためにあなたの匿名化されたデータを合法的に使用することを承認します。",
+      "participation_heading": "参加",
+      "participation_text": "参加は完全に任意です。いつでも応答コードを使用してsynexisproject@gmail.comに連絡することで参加を取り消すことができます。",
+      "checkbox": "この同意書を読んで理解し、Foremark予知体験アーカイブへの参加に同意します。"
+    },
+    "experience": {
+      "section_title": "あなたの体験",
+      "narrative_label": "できるだけ詳しく体験を説明してください。",
+      "narrative_hint": "イメージ、感情、感覚的な詳細、重要と感じたことを含めてください。名前、住所、個人を特定できる情報は含めないでください。",
+      "narrative_placeholder": "体験したことを説明してください...",
+      "manifest_label": "この体験はどのように現れましたか？（すべて選択）",
+      "manifest_opts": {
+        "Dream": "夢",
+        "Waking vision": "覚醒時のビジョン",
+        "Auditory impression": "聴覚的な印象",
+        "Bodily sensation": "身体的感覚",
+        "Emotional foreknowledge": "感情的な予知",
+        "Symbolic imagery": "象徴的なイメージ",
+        "Remote viewing / structured practice": "遠隔視・構造化された実践",
+        "Other": "その他"
+      },
+      "intensity_label": "体験の強度",
+      "intensity_hint": "1 = 最小限、5 = 圧倒的",
+      "concrete_label": "具体的 vs 象徴的",
+      "concrete_hint": "1 = 完全に象徴的、5 = 完全に具体的",
+      "certainty_label": "体験時の確信度",
+      "certainty_hint": "1 = まったくない、5 = 完全に確信",
+      "impact_label": "この体験はあなたの人生にどのような影響を与えましたか？",
+      "min_negative": "非常に否定的",
+      "max_positive": "非常に肯定的",
+      "min_minimal": "最小限",
+      "max_overwhelming": "圧倒的",
+      "min_symbolic": "完全に象徴的",
+      "max_concrete": "完全に具体的",
+      "min_uncertain": "確信なし",
+      "max_certain": "完全に確信",
+      "consciousness_label": "体験時の意識状態",
+      "consciousness_opts": {
+        "Normal waking": "通常の覚醒状態",
+        "Light sleep": "浅い眠り・うとうと",
+        "Lucid dream": "明晰夢",
+        "Non-lucid dream": "通常の夢",
+        "Hypnagogia": "入眠時幻覚（眠りに落ちる時）",
+        "Hypnopompia": "覚醒時幻覚（目覚める時）",
+        "Sleep paralysis": "睡眠麻痺（金縛り）",
+        "OBE": "体外離脱体験（OBE）",
+        "Meditation": "瞑想・集中状態",
+        "Deep relaxation": "深いリラックス状態",
+        "Other": "その他・不明"
+      }
+    },
+    "timing": {
+      "section_title": "いつ・どこで",
+      "date_label": "体験の日付",
+      "time_label": "時刻（わかる場合）",
+      "tz_label": "タイムゾーン",
+      "tz_opts": {
+        "Eastern (ET)": "東部標準時 (ET)",
+        "Central (CT)": "中部標準時 (CT)",
+        "Mountain (MT)": "山岳部標準時 (MT)",
+        "Pacific (PT)": "太平洋標準時 (PT)",
+        "Alaska (AKT)": "アラスカ標準時",
+        "Hawaii (HST)": "ハワイ標準時",
+        "UTC": "UTC",
+        "Other": "その他"
+      },
+      "confidence_label": "時刻の確信度",
+      "confidence_opts": {
+        "Exact": "正確",
+        "Approximate": "おおよそ",
+        "Estimated": "推定",
+        "Unknown": "不明"
+      },
+      "location_precision_label": "体験時のあなたの場所",
+      "location_precision_opts": {
+        "Country only": "国のみ",
+        "State or Province": "州・省",
+        "City": "市区町村",
+        "Prefer not to say": "回答しない"
+      },
+      "country_label": "国",
+      "state_label": "州・省",
+      "city_label": "市区町村",
+      "perceived_type_label": "体験は特定の場所を示していましたか？",
+      "perceived_type_opts": {
+        "Specific place": "特定の場所",
+        "General region": "一般的な地域",
+        "Symbolic or non-specific": "象徴的・非特定的",
+        "Unknown": "不明"
+      },
+      "perceived_desc_label": "その場所を説明してください"
+    },
+    "event": {
+      "section_title": "関連する出来事",
+      "timeframe_label": "体験は出来事の特定の時間枠を示していましたか？",
+      "timeframe_opts": {
+        "Yes": "はい",
+        "No": "いいえ",
+        "Not sure": "わからない"
+      },
+      "timeframe_type_label": "どのような時間枠でしたか？",
+      "timeframe_type_opts": {
+        "Specific date": "特定の日付",
+        "Date range": "日付の範囲",
+        "Month and year": "月と年",
+        "Season and year": "季節と年",
+        "Relative window (e.g. within a week)": "相対的な期間（例：1週間以内）"
+      },
+      "occurred_label": "あなたの知る限り、関連する出来事が起きましたか？",
+      "occurred_opts": {
+        "Yes": "はい",
+        "No": "いいえ",
+        "Not sure": "わからない"
+      },
+      "event_desc_label": "出来事を説明してください",
+      "event_desc_placeholder": "何が起きましたか？名前や個人情報は含めないでください。",
+      "event_cat_label": "出来事のカテゴリ",
+      "event_cat_opts": {
+        "Geophysical (earthquake, flood, tsunami, volcanic)": "地球物理学的（地震、洪水、津波、火山）",
+        "Infrastructure / technological": "インフラ・技術的",
+        "Human-social / political": "人間・社会・政治的",
+        "Personal": "個人的",
+        "Other": "その他"
+      },
+      "event_date_label": "出来事の日付（わかる場合）",
+      "event_time_label": "出来事の時刻（わかる場合）",
+      "event_tz_label": "出来事のタイムゾーン",
+      "event_location_label": "出来事の場所（わかる場合）",
+      "anticipated_label": "その出来事は一般的に予想・予測されていましたか？",
+      "anticipated_opts": {
+        "Yes": "はい",
+        "No": "いいえ",
+        "Not sure": "わからない"
+      },
+      "impact_label": "体験はどのような影響・結果を示唆していましたか？（すべて選択）",
+      "impact_opts": {
+        "Ground shaking / earthquake": "地震・揺れ",
+        "Flooding": "洪水",
+        "Tsunami": "津波",
+        "Volcanic activity": "火山活動",
+        "Wildfire": "山火事",
+        "Explosion": "爆発",
+        "Aircraft incident": "航空機事故",
+        "Infrastructure failure": "インフラ障害",
+        "Mass casualty event": "大規模死傷事故",
+        "Political violence": "政治的暴力",
+        "Death of individual": "個人の死",
+        "Economic disruption": "経済的混乱",
+        "Environmental contamination": "環境汚染",
+        "Symbolic / unclear": "象徴的・不明確",
+        "Other": "その他"
+      },
+      "scale_label": "体験が示す規模",
+      "scale_opts": {
+        "Individual": "個人",
+        "Small group": "小グループ",
+        "Building or local": "建物・局所",
+        "City": "都市",
+        "Regional": "地域",
+        "National": "国家",
+        "International": "国際",
+        "Global": "世界",
+        "Unknown": "不明"
+      }
+    },
+    "verification": {
+      "section_title": "確認と記録",
+      "told_label": "この体験を他の人に話しましたか？",
+      "told_opts": {
+        "Yes": "はい",
+        "No": "いいえ"
+      },
+      "shared_label": "関連する出来事が起きる前に、体験を他の人と共有しましたか？",
+      "shared_opts": {
+        "Yes": "はい",
+        "No": "いいえ",
+        "Not applicable": "該当なし"
+      },
+      "has_doc_label": "出来事が起きる前に作成した記録（日記、メール、録音など）はありますか？",
+      "has_doc_opts": {
+        "Yes": "はい",
+        "No": "いいえ"
+      },
+      "doc_types_label": "記録の種類（すべて選択）",
+      "doc_types_opts": {
+        "Journal or diary": "日記",
+        "Email": "メール",
+        "Text message": "テキストメッセージ",
+        "Social media post": "ソーシャルメディア投稿",
+        "Audio or video recording": "音声・動画",
+        "Other": "その他"
+      },
+      "reason_label": "この体験を提出する理由（任意）"
+    },
+    "demographics": {
+      "section_title": "あなたについて",
+      "section_sub": "すべて任意です",
+      "age_label": "年齢",
+      "education_label": "正規教育年数（例：16年=学士号）",
+      "gender_label": "性別",
+      "gender_opts": {
+        "Female": "女性",
+        "Male": "男性",
+        "Non-binary": "ノンバイナリー",
+        "Prefer to self-describe": "自己記述を希望",
+        "Prefer not to say": "回答しない"
+      },
+      "country_label": "居住国",
+      "state_label": "州（米国の場合）",
+      "media_label": "あなたの体験をSynexis Projectの教育資料で匿名で使用することに同意しますか？",
+      "media_opts": {
+        "Yes": "はい",
+        "No": "いいえ"
+      }
+    },
     "error_consent": "送信には同意が必要です。",
     "error_narrative": "20文字以上の説明を入力してください。",
     "error_generic": "送信に失敗しました。もう一度お試しください。"
   },
   "success": {
-    "your_code": "あなたの応答コード", "timestamped": "タイムスタンプ", "verified": "RFC 3161 検証済み · FreeTSA.org",
-    "submission_id": "送信ID", "qr_label": "暗号証明 — スキャンして保存",
+    "your_code": "あなたの応答コード",
+    "timestamped": "タイムスタンプ",
+    "verified": "RFC 3161 検証済み · FreeTSA.org",
+    "submission_id": "送信ID",
+    "qr_label": "暗号証明 — スキャンして保存",
     "qr_hint": "このQRコードには応答コードとRFC 3161タイムスタンプが含まれています。スマートフォンのカメラでスキャンして保存してください。",
-    "ack_required": "続行前にアクションが必要です", "ack_done": "応答コードを保存しました",
+    "ack_required": "続行前にアクションが必要です",
+    "ack_done": "応答コードを保存しました",
     "ack_label": "スクリーンショット、QRコードのスキャン、または書き留めることで応答コードを保存しました。このコードがないと、将来の出来事をこの送信に関連付けることができないことを理解しています。",
-    "thank_you": "ありがとうございます。", "sub": "The Synexis Projectと体験を共有していただきありがとうございます。このような貢献が真剣な予知研究を可能にします。",
-    "anonymous": "あなたの送信は完全に匿名です。", "return_home": "ホームに戻る", "submit_followup": "フォローアップを送信"
+    "thank_you": "ありがとうございます。",
+    "sub": "The Synexis Projectと体験を共有していただきありがとうございます。このような貢献が真剣な予知研究を可能にします。",
+    "anonymous": "あなたの送信は完全に匿名です。",
+    "return_home": "ホームに戻る",
+    "submit_followup": "フォローアップを送信"
   },
   "followup": {
-    "title": "フォローアップを送信する", "sub": "関連する出来事が発生した場合、応答コードを使用して元の送信に関連付けてください。",
-    "code_label": "応答コード", "code_placeholder": "FM-YYYYMM-XXXX",
-    "verify": "コードを確認", "verifying": "確認中...", "error_code": "応答コードが見つかりません。確認してもう一度お試しください。",
-    "verified_label": "コード確認済み · 元の送信:", "submit": "フォローアップを送信", "submitting": "送信中...",
-    "recorded": "フォローアップを記録しました。", "recorded_sub": "フォローアップにタイムスタンプが付きました。T1からT2への証明チェーンが完成しました。"
+    "title": "フォローアップを送信する",
+    "sub": "関連する出来事が発生した場合、応答コードを使用して元の送信に関連付けてください。",
+    "code_label": "応答コード",
+    "code_placeholder": "FM-YYYYMM-XXXX",
+    "verify": "コードを確認",
+    "verifying": "確認中...",
+    "error_code": "応答コードが見つかりません。確認してもう一度お試しください。",
+    "verified_label": "コード確認済み · 元の送信:",
+    "submit": "フォローアップを送信",
+    "submitting": "送信中...",
+    "recorded": "フォローアップを記録しました。",
+    "recorded_sub": "フォローアップにタイムスタンプが付きました。T1からT2への証明チェーンが完成しました。"
   },
-  "footer": { "copy": "The Synexis Project · ForemarkはSynexis Projectのイニシアチブです" }
+  "footer": {
+    "copy": "The Synexis Project · ForemarkはSynexis Projectのイニシアチブです"
+  }
 }

@@ -1,34 +1,301 @@
 {
-  "nav": { "record": "Itala ang Karanasan", "followup": "Mag-submit ng Follow-up", "about": "Tungkol", "contact": "Makipag-ugnayan" },
-  "hero": { "eyebrow": "Foremark · The Synexis Project", "tagline": "Itala ang iyong mga perception bago pa kumpirmahin ng mundo." },
+  "nav": {
+    "record": "Itala",
+    "followup": "Follow-up",
+    "about": "Tungkol",
+    "contact": "Makipag-ugnayan"
+  },
+  "hero": {
+    "eyebrow": "Foremark · The Synexis Project",
+    "tagline": "Itala ang iyong mga perception bago pa kumpirmahin ng mundo."
+  },
   "submit": {
     "title": "Itala ang karanasan",
     "sub": "Lahat ng submission ay tumatanggap ng cryptographic timestamp bago suriin.",
-    "steps": ["Pahintulot", "Karanasan", "Oras", "Pangyayari", "Pagpapatunay", "Tungkol sa iyo"],
-    "continue": "Magpatuloy", "back": "Bumalik", "submit": "I-submit ang karanasan", "submitting": "Isinusumite...",
-    "narrative_label": "Mangyaring ilarawan ang iyong karanasan nang may maraming detalye hangga't maaari.",
-    "narrative_hint": "Isama ang mga imahe, emosyon, pandamdam na detalye, at anumang tila mahalaga. Huwag isama ang mga pangalan, address, o personal na impormasyon.",
-    "narrative_placeholder": "Ilarawan ang iyong naranasan...",
-    "consent_checkbox": "Nabasa at naintindihan ko ang form na ito ng pahintulot at sumasang-ayon akong lumahok sa Foremark Precognitive Experience Archive.",
+    "steps": [
+      "Pahintulot",
+      "Karanasan",
+      "Oras at Lugar",
+      "Pangyayari",
+      "Pagpapatunay",
+      "Tungkol sa iyo"
+    ],
+    "continue": "Magpatuloy",
+    "back": "Bumalik",
+    "submit": "I-submit ang karanasan",
+    "submitting": "Isinusumite...",
+    "consent": {
+      "section_title": "Pahintulot at pakikilahok",
+      "study_title": "Foremark Precognitive Experience Archive",
+      "pi": "Joseph C. Tulloss, The Synexis Project",
+      "purpose_heading": "Layunin",
+      "purpose_text": "Nangongolekta ang pag-aaral na ito ng mga karanasang anticipatory, kasama ang mga panaginip, visions habang gising, somatic impressions, at emosyonal na kaalaman, upang suportahan ang siyentipikong pananaliksik sa precognition ng tao. Dapat kang may 18 taong gulang o higit pa para lumahok.",
+      "procedures_heading": "Mga Pamamaraan",
+      "procedures_text": "Ang iyong pakikilahok ay magtatagal ng humigit-kumulang 10 hanggang 15 minuto. Pipiliin mo muna ang kategoryang pinaka-angkop sa iyong karanasan, pagkatapos ay ilarawan ito sa iyong sariling mga salita.",
+      "procedures_note": "Kung hindi ka magsasama ng impormasyon na nakakakilala sa submission mo, ang iyong submission ay magiging ganap na anonymous.",
+      "timestamp_heading": "Cryptographic Timestamp",
+      "timestamp_text": "Lahat ng submission ay tumatanggap ng RFC 3161 timestamp mula sa isang pinagkakatiwalaang awtoridad sa oras ng pagtanggap, bago ang anumang pagsusuri.",
+      "data_heading": "Ano ang Mangyayari sa Data?",
+      "data_text": "Ang iyong data ay iingatan nang walang takdang panahon para sa pananaliksik ng The Synexis Project. Ang anonymous na data ay maaaring ibahagi sa mga kasosyo sa pananaliksik.",
+      "confidentiality_heading": "Kumpidensiyalidad",
+      "confidentiality_text": "Ang iyong impormasyon ay itatago sa mga naka-encrypt na sistema na may kontrol sa pag-access.",
+      "risks_heading": "Mga Panganib",
+      "risks_text": "Minimal ang mga panganib. Ang pangunahing panganib ay isang minimal na posibilidad ng pagkawala ng kumpidensiyalidad.",
+      "benefits_heading": "Mga Benepisyo",
+      "benefits_text": "Maaari kang makinabang nang personal o hindi. Ang iyong kontribusyon ay maaaring makatulong sa pagsulong ng siyentipikong pag-unawa sa precognitive phenomena.",
+      "costs_heading": "Gastos",
+      "costs_text": "Walang gastos para lumahok.",
+      "data_use_heading": "Paggamit ng Data",
+      "data_use_text": "Sa pamamagitan ng pagbibigay ng pahintulot na lumahok, kinikilala mo na maaaring gumawa ng legal na paggamit ang The Synexis Project ng iyong anonymous na data para sa hinaharap na pananaliksik.",
+      "participation_heading": "Pakikilahok",
+      "participation_text": "Ang pakikilahok ay ganap na boluntaryo. Maaari kang mag-withdraw anumang oras sa pamamagitan ng pakikipag-ugnayan sa synexisproject@gmail.com gamit ang iyong response code.",
+      "checkbox": "Nabasa at naintindihan ko ang form na ito ng pahintulot at sumasang-ayon akong lumahok sa Foremark Precognitive Experience Archive."
+    },
+    "experience": {
+      "section_title": "Ang iyong karanasan",
+      "narrative_label": "Mangyaring ilarawan ang iyong karanasan nang may maraming detalye hangga't maaari.",
+      "narrative_hint": "Isama ang mga imahe, emosyon, pandamdam na detalye. Huwag isama ang mga pangalan, address, o personal na impormasyon.",
+      "narrative_placeholder": "Ilarawan ang iyong naranasan...",
+      "manifest_label": "Paano nagpakita ang karanasang ito? (Piliin lahat ng naaangkop)",
+      "manifest_opts": {
+        "Dream": "Panaginip",
+        "Waking vision": "Vision habang gising",
+        "Auditory impression": "Auditory impression",
+        "Bodily sensation": "Sensasyon sa katawan",
+        "Emotional foreknowledge": "Emosyonal na kaalaman",
+        "Symbolic imagery": "Simbolikong imahe",
+        "Remote viewing / structured practice": "Remote viewing / structured practice",
+        "Other": "Iba pa"
+      },
+      "intensity_label": "Intensity ng karanasan",
+      "intensity_hint": "1 = minimal, 5 = napakalaki",
+      "concrete_label": "Konkrete vs. simboliko",
+      "concrete_hint": "1 = ganap na simboliko, 5 = ganap na konkrete",
+      "certainty_label": "Katiyakan sa oras na iyon",
+      "certainty_hint": "1 = wala, 5 = ganap na tiyak",
+      "impact_label": "Paano nakaapekto ang karanasang ito sa iyong buhay?",
+      "min_negative": "Napaka-negatibo",
+      "max_positive": "Napaka-positibo",
+      "min_minimal": "Minimal",
+      "max_overwhelming": "Napakalaki",
+      "min_symbolic": "Ganap na simboliko",
+      "max_concrete": "Ganap na konkrete",
+      "min_uncertain": "Hindi tiyak",
+      "max_certain": "Ganap na tiyak",
+      "consciousness_label": "Kalagayan ng kamalayan sa oras ng karanasan",
+      "consciousness_opts": {
+        "Normal waking": "Normal na pagkagising",
+        "Light sleep": "Magaan na tulog / pag-aantok",
+        "Lucid dream": "Lucid dream",
+        "Non-lucid dream": "Ordinaryong panaginip",
+        "Hypnagogia": "Hypnagogia (habang natutulog)",
+        "Hypnopompia": "Hypnopompia (habang nagigising)",
+        "Sleep paralysis": "Sleep paralysis",
+        "OBE": "Out-of-body experience (OBE)",
+        "Meditation": "Meditasyon / nakatuong atensyon",
+        "Deep relaxation": "Malalim na relaxasyon",
+        "Other": "Iba pa / hindi malinaw"
+      }
+    },
+    "timing": {
+      "section_title": "Kailan at saan",
+      "date_label": "Petsa ng karanasan",
+      "time_label": "Oras (kung kilala)",
+      "tz_label": "Time zone",
+      "tz_opts": {
+        "Eastern (ET)": "Eastern (ET)",
+        "Central (CT)": "Central (CT)",
+        "Mountain (MT)": "Mountain (MT)",
+        "Pacific (PT)": "Pacific (PT)",
+        "Alaska (AKT)": "Alaska (AKT)",
+        "Hawaii (HST)": "Hawaii (HST)",
+        "UTC": "UTC",
+        "Other": "Iba pa"
+      },
+      "confidence_label": "Kumpiyansa tungkol sa oras",
+      "confidence_opts": {
+        "Exact": "Eksaktong",
+        "Approximate": "Halos",
+        "Estimated": "Tinantiya",
+        "Unknown": "Hindi alam"
+      },
+      "location_precision_label": "Ang iyong lokasyon sa oras ng karanasan",
+      "location_precision_opts": {
+        "Country only": "Bansa lamang",
+        "State or Province": "Estado o probinsya",
+        "City": "Lungsod",
+        "Prefer not to say": "Mas gusto ko hindi sabihin"
+      },
+      "country_label": "Bansa",
+      "state_label": "Estado o probinsya",
+      "city_label": "Lungsod",
+      "perceived_type_label": "Tila ba ang karanasan ay tumutukoy sa isang tiyak na lugar?",
+      "perceived_type_opts": {
+        "Specific place": "Tiyak na lugar",
+        "General region": "Pangkalahatang lugar",
+        "Symbolic or non-specific": "Simboliko o hindi tiyak",
+        "Unknown": "Hindi alam"
+      },
+      "perceived_desc_label": "Ilarawan ang lugar na iyon"
+    },
+    "event": {
+      "section_title": "Kaugnay na pangyayari",
+      "timeframe_label": "Nagmungkahi ba ang iyong karanasan ng isang tiyak na timeframe?",
+      "timeframe_opts": {
+        "Yes": "Oo",
+        "No": "Hindi",
+        "Not sure": "Hindi sigurado"
+      },
+      "timeframe_type_label": "Anong uri ng timeframe?",
+      "timeframe_type_opts": {
+        "Specific date": "Tiyak na petsa",
+        "Date range": "Hanay ng petsa",
+        "Month and year": "Buwan at taon",
+        "Season and year": "Panahon at taon",
+        "Relative window (e.g. within a week)": "Relatibong window (hal. sa loob ng isang linggo)"
+      },
+      "occurred_label": "Sa iyong kaalaman, naganap na ba ang isang kaugnay na pangyayari?",
+      "occurred_opts": {
+        "Yes": "Oo",
+        "No": "Hindi",
+        "Not sure": "Hindi sigurado"
+      },
+      "event_desc_label": "Ilarawan ang pangyayari",
+      "event_desc_placeholder": "Ano ang naganap? Walang pangalan o impormasyon na nakakakilala.",
+      "event_cat_label": "Kategorya ng pangyayari",
+      "event_cat_opts": {
+        "Geophysical (earthquake, flood, tsunami, volcanic)": "Geophysical (lindol, baha, tsunami, bulkan)",
+        "Infrastructure / technological": "Imprastraktura / teknolohikal",
+        "Human-social / political": "Tao-panlipunan / pulitikal",
+        "Personal": "Personal",
+        "Other": "Iba pa"
+      },
+      "event_date_label": "Petsa ng pangyayari (kung kilala)",
+      "event_time_label": "Oras ng pangyayari (kung kilala)",
+      "event_tz_label": "Time zone ng pangyayari",
+      "event_location_label": "Lokasyon ng pangyayari (kung kilala)",
+      "anticipated_label": "Ang pangyayari ba ay inaasahan o hinulaan ng publiko?",
+      "anticipated_opts": {
+        "Yes": "Oo",
+        "No": "Hindi",
+        "Not sure": "Hindi sigurado"
+      },
+      "impact_label": "Anong uri ng epekto ang iminungkahi ng iyong karanasan? (Piliin lahat ng naaangkop)",
+      "impact_opts": {
+        "Ground shaking / earthquake": "Lindol / pagyanig",
+        "Flooding": "Baha",
+        "Tsunami": "Tsunami",
+        "Volcanic activity": "Aktibidad ng bulkan",
+        "Wildfire": "Sunog sa kagubatan",
+        "Explosion": "Pagsabog",
+        "Aircraft incident": "Insidente ng eroplano",
+        "Infrastructure failure": "Pagpalya ng imprastraktura",
+        "Mass casualty event": "Malaking bilang ng biktima",
+        "Political violence": "Pulitikal na karahasan",
+        "Death of individual": "Kamatayan ng indibidwal",
+        "Economic disruption": "Pagkagambala sa ekonomiya",
+        "Environmental contamination": "Polusyon sa kapaligiran",
+        "Symbolic / unclear": "Simboliko / hindi malinaw",
+        "Other": "Iba pa"
+      },
+      "scale_label": "Anong sukat ang tila nasangkot?",
+      "scale_opts": {
+        "Individual": "Indibidwal",
+        "Small group": "Maliit na grupo",
+        "Building or local": "Gusali o lokal",
+        "City": "Lungsod",
+        "Regional": "Rehiyonal",
+        "National": "Pambansa",
+        "International": "Internasyonal",
+        "Global": "Global",
+        "Unknown": "Hindi alam"
+      }
+    },
+    "verification": {
+      "section_title": "Pag-verify at dokumentasyon",
+      "told_label": "Nagsabi ka ba sa iba tungkol sa karanasang ito?",
+      "told_opts": {
+        "Yes": "Oo",
+        "No": "Hindi"
+      },
+      "shared_label": "Nagbahagi ka ba ng impormasyon bago naganap ang kaugnay na pangyayari?",
+      "shared_opts": {
+        "Yes": "Oo",
+        "No": "Hindi",
+        "Not applicable": "Hindi applicable"
+      },
+      "has_doc_label": "Mayroon ka bang dokumentasyon na ginawa bago ang kaugnay na pangyayari?",
+      "has_doc_opts": {
+        "Yes": "Oo",
+        "No": "Hindi"
+      },
+      "doc_types_label": "Anong uri ng dokumentasyon? (Piliin lahat ng naaangkop)",
+      "doc_types_opts": {
+        "Journal or diary": "Journal o talaarawan",
+        "Email": "Email",
+        "Text message": "Text message",
+        "Social media post": "Post sa social media",
+        "Audio or video recording": "Rekording ng audio o video",
+        "Other": "Iba pa"
+      },
+      "reason_label": "Bakit mo isinusumite ang karanasang ito? (opsyonal)"
+    },
+    "demographics": {
+      "section_title": "Tungkol sa iyo",
+      "section_sub": "Lahat ay opsyonal",
+      "age_label": "Edad",
+      "education_label": "Taon ng pormal na edukasyon (hal. 16 = bachelor's degree)",
+      "gender_label": "Kasarian",
+      "gender_opts": {
+        "Female": "Babae",
+        "Male": "Lalaki",
+        "Non-binary": "Non-binary",
+        "Prefer to self-describe": "Mas gusto kong ilarawan ang sarili ko",
+        "Prefer not to say": "Mas gusto ko hindi sabihin"
+      },
+      "country_label": "Bansang tinitirhan",
+      "state_label": "Estado (kung US)",
+      "media_label": "Sumasang-ayon ka ba na payagan ang iyong karanasan na gamitin nang anonymous sa mga materyales na pang-edukasyon?",
+      "media_opts": {
+        "Yes": "Oo",
+        "No": "Hindi"
+      }
+    },
     "error_consent": "Kailangan ang pahintulot para mag-submit.",
     "error_narrative": "Mangyaring magbigay ng paglalarawan na may hindi bababa sa 20 na karakter.",
     "error_generic": "Nabigo ang pagsusumite. Mangyaring subukan muli."
   },
   "success": {
-    "your_code": "Ang iyong response code", "timestamped": "Naka-timestamp noong", "verified": "Na-verify ng RFC 3161 · FreeTSA.org",
-    "submission_id": "Submission ID", "qr_label": "Cryptographic na patunay — i-scan para i-save",
-    "qr_hint": "Ang QR code na ito ay naglalaman ng iyong response code at RFC 3161 timestamp. I-scan ito gamit ang camera ng iyong telepono para i-save ang portable na rekord ng patunay.",
-    "ack_required": "Kailangan ng aksyon bago magpatuloy", "ack_done": "Na-save ang response code",
-    "ack_label": "Na-save ko na ang aking response code sa pamamagitan ng screenshot, pag-scan ng QR code, o pagsulat nito. Naiintindihan ko na kung wala ang code na ito, hindi ko maaaring iugnay ang isang hinaharap na pangyayari sa submission na ito.",
-    "thank_you": "Salamat.", "sub": "Salamat sa pagbabahagi ng iyong karanasan sa The Synexis Project. Ang ganitong uri ng kontribusyon ang nagpapahintulot sa seryosong pananaliksik sa precognition.",
-    "anonymous": "Ang iyong submission ay ganap na anonymous.", "return_home": "Bumalik sa tahanan", "submit_followup": "Mag-submit ng Follow-up"
+    "your_code": "Ang iyong response code",
+    "timestamped": "Naka-timestamp noong",
+    "verified": "Na-verify ng RFC 3161 · FreeTSA.org",
+    "submission_id": "Submission ID",
+    "qr_label": "Cryptographic na patunay — i-scan para i-save",
+    "qr_hint": "Ang QR code na ito ay naglalaman ng iyong response code at RFC 3161 timestamp.",
+    "ack_required": "Kailangan ng aksyon bago magpatuloy",
+    "ack_done": "Na-save ang response code",
+    "ack_label": "Na-save ko na ang aking response code. Naiintindihan ko na kung wala ang code na ito, hindi ko maaaring iugnay ang isang hinaharap na pangyayari.",
+    "thank_you": "Salamat.",
+    "sub": "Salamat sa pagbabahagi ng iyong karanasan sa The Synexis Project.",
+    "anonymous": "Ang iyong submission ay ganap na anonymous.",
+    "return_home": "Bumalik sa tahanan",
+    "submit_followup": "Mag-submit ng Follow-up"
   },
   "followup": {
-    "title": "Mag-submit ng follow-up", "sub": "Kung naganap na ang isang kaugnay na pangyayari, iugnay ito sa iyong orihinal na submission gamit ang iyong response code.",
-    "code_label": "Response code", "code_placeholder": "FM-YYYYMM-XXXX",
-    "verify": "I-verify ang code", "verifying": "Bine-verify...", "error_code": "Hindi nahanap ang response code. Mangyaring suriin at subukan muli.",
-    "verified_label": "Na-verify ang code · Orihinal na submission:", "submit": "I-submit ang follow-up", "submitting": "Isinusumite...",
-    "recorded": "Naitala ang follow-up.", "recorded_sub": "Ang iyong follow-up ay naka-timestamp na. Kumpleto na ang T1 hanggang T2 na provenance chain."
+    "title": "Mag-submit ng follow-up",
+    "sub": "Kung naganap na ang isang kaugnay na pangyayari, iugnay ito sa iyong orihinal na submission.",
+    "code_label": "Response code",
+    "code_placeholder": "FM-YYYYMM-XXXX",
+    "verify": "I-verify ang code",
+    "verifying": "Bine-verify...",
+    "error_code": "Hindi nahanap ang response code.",
+    "verified_label": "Na-verify ang code · Orihinal na submission:",
+    "submit": "I-submit ang follow-up",
+    "submitting": "Isinusumite...",
+    "recorded": "Naitala ang follow-up.",
+    "recorded_sub": "Ang iyong follow-up ay naka-timestamp na. Kumpleto na ang T1 hanggang T2 na chain."
   },
-  "footer": { "copy": "The Synexis Project · Ang Foremark ay isang inisyatiba ng Synexis Project" }
+  "footer": {
+    "copy": "The Synexis Project · Ang Foremark ay isang inisyatiba ng Synexis Project"
+  }
 }

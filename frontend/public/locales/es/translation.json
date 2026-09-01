@@ -1,34 +1,301 @@
 {
-  "nav": { "record": "Registrar una experiencia", "followup": "Enviar seguimiento", "about": "Acerca de", "contact": "Contacto" },
-  "hero": { "eyebrow": "Foremark · The Synexis Project", "tagline": "Registra tus percepciones antes de que el mundo las confirme." },
+  "nav": {
+    "record": "Registrar",
+    "followup": "Seguimiento",
+    "about": "Acerca de",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "eyebrow": "Foremark · The Synexis Project",
+    "tagline": "Registra tus percepciones antes de que el mundo las confirme."
+  },
   "submit": {
     "title": "Registrar una experiencia",
     "sub": "Todos los envíos reciben una marca de tiempo criptográfica antes de la revisión.",
-    "steps": ["Consentimiento", "Experiencia", "Tiempo", "Evento", "Verificación", "Sobre ti"],
-    "continue": "Continuar", "back": "Atrás", "submit": "Enviar experiencia", "submitting": "Enviando...",
-    "narrative_label": "Por favor, describe tu experiencia con el mayor detalle posible.",
-    "narrative_hint": "Incluye imágenes, emociones, detalles sensoriales y todo lo que te pareció significativo. No incluyas nombres, direcciones ni información personal identificable.",
-    "narrative_placeholder": "Describe lo que experimentaste...",
-    "consent_checkbox": "He leído y comprendido este formulario de consentimiento y acepto participar en el Archivo de Experiencias Precognitivas de Foremark.",
+    "steps": [
+      "Consentimiento",
+      "Experiencia",
+      "Tiempo y lugar",
+      "Evento",
+      "Verificación",
+      "Sobre ti"
+    ],
+    "continue": "Continuar",
+    "back": "Atrás",
+    "submit": "Enviar experiencia",
+    "submitting": "Enviando...",
+    "consent": {
+      "section_title": "Consentimiento y participación",
+      "study_title": "Archivo de Experiencias Precognitivas de Foremark",
+      "pi": "Joseph C. Tulloss, The Synexis Project",
+      "purpose_heading": "Propósito",
+      "purpose_text": "Este estudio recopila experiencias precognitivas y anticipatorias, incluyendo sueños, visiones en vigilia, impresiones somáticas y presciencia emocional, para apoyar la investigación científica sobre la precognición humana. Debes tener 18 años o más para participar.",
+      "procedures_heading": "Procedimientos",
+      "procedures_text": "Tu participación tomará aproximadamente 10 a 15 minutos. Primero seleccionarás la categoría que mejor describe tu experiencia, luego la describirás con tus propias palabras. Responderás preguntas estructuradas sobre el momento, lugar, características y cualquier resultado relacionado.",
+      "procedures_note": "Si no incluyes información identificable en tu respuesta, tu envío será completamente anónimo. El código de respuesta es el único identificador que te vincula a tu registro.",
+      "timestamp_heading": "Marca de tiempo criptográfica",
+      "timestamp_text": "Todos los envíos reciben una marca de tiempo RFC 3161 de una autoridad de confianza en el momento de la recepción, antes de cualquier revisión. Esto establece un registro verificable de que tu envío existió antes de que se conociera cualquier evento asociado.",
+      "data_heading": "¿Qué pasará con los datos?",
+      "data_text": "Tus datos se conservarán indefinidamente para investigaciones futuras por parte de The Synexis Project. Los datos anónimos pueden compartirse con socios de investigación. Ningún conjunto de datos compartido incluirá información de identificación personal.",
+      "confidentiality_heading": "Confidencialidad",
+      "confidentiality_text": "Tu información se almacenará en sistemas encriptados con control de acceso. Existe un riesgo mínimo de pérdida de confidencialidad inherente a cualquier sistema de recopilación de datos digitales.",
+      "risks_heading": "Riesgos",
+      "risks_text": "Los riesgos son mínimos. El riesgo principal es una posibilidad mínima de pérdida de confidencialidad.",
+      "benefits_heading": "Beneficios",
+      "benefits_text": "Puede que te beneficies personalmente o no. Al contribuir con tu experiencia, puedes ayudar a avanzar en la comprensión científica de los fenómenos precognitivos.",
+      "costs_heading": "Costos",
+      "costs_text": "No hay costo para participar.",
+      "data_use_heading": "Uso de datos y asociaciones de investigación",
+      "data_use_text": "Al consentir en participar, reconoces que The Synexis Project puede hacer uso legal de tus datos anonimizados para investigaciones futuras o colaboraciones con socios de investigación.",
+      "participation_heading": "Participación",
+      "participation_text": "La participación es completamente voluntaria. Puedes retirarte en cualquier momento contactando a synexisproject@gmail.com con tu código de respuesta.",
+      "checkbox": "He leído y comprendido este formulario de consentimiento y acepto participar en el Archivo de Experiencias Precognitivas de Foremark."
+    },
+    "experience": {
+      "section_title": "Tu experiencia",
+      "narrative_label": "Por favor, describe tu experiencia con el mayor detalle posible.",
+      "narrative_hint": "Incluye imágenes, emociones, detalles sensoriales y todo lo que te pareció significativo. No incluyas nombres, direcciones ni información personal identificable.",
+      "narrative_placeholder": "Describe lo que experimentaste...",
+      "manifest_label": "¿Cómo se manifestó esta experiencia? (Selecciona todo lo que aplique)",
+      "manifest_opts": {
+        "Dream": "Sueño",
+        "Waking vision": "Visión en vigilia",
+        "Auditory impression": "Impresión auditiva",
+        "Bodily sensation": "Sensación corporal",
+        "Emotional foreknowledge": "Presciencia emocional",
+        "Symbolic imagery": "Imágenes simbólicas",
+        "Remote viewing / structured practice": "Visión remota / práctica estructurada",
+        "Other": "Otro"
+      },
+      "intensity_label": "Intensidad de la experiencia",
+      "intensity_hint": "1 = mínima, 5 = abrumadora",
+      "concrete_label": "Concreta vs. simbólica",
+      "concrete_hint": "1 = puramente simbólica, 5 = completamente concreta",
+      "certainty_label": "Certeza en el momento",
+      "certainty_hint": "1 = ninguna, 5 = completamente cierto",
+      "impact_label": "¿Cómo impactó esta experiencia en tu vida?",
+      "min_negative": "Muy negativa",
+      "max_positive": "Muy positiva",
+      "min_minimal": "Mínima",
+      "max_overwhelming": "Abrumadora",
+      "min_symbolic": "Puramente simbólica",
+      "max_concrete": "Completamente concreta",
+      "min_uncertain": "Sin certeza",
+      "max_certain": "Completamente cierto",
+      "consciousness_label": "Estado de conciencia en el momento de la experiencia",
+      "consciousness_opts": {
+        "Normal waking": "Conciencia normal despierto",
+        "Light sleep": "Sueño ligero / somnolencia",
+        "Lucid dream": "Sueño lúcido",
+        "Non-lucid dream": "Sueño no lúcido",
+        "Hypnagogia": "Hipnagogia (al quedarse dormido)",
+        "Hypnopompia": "Hipnopompia (al despertar)",
+        "Sleep paralysis": "Parálisis del sueño",
+        "OBE": "Experiencia fuera del cuerpo (EFC)",
+        "Meditation": "Meditación / atención enfocada",
+        "Deep relaxation": "Relajación profunda",
+        "Other": "Otro / no claro"
+      }
+    },
+    "timing": {
+      "section_title": "Cuándo y dónde",
+      "date_label": "Fecha de la experiencia",
+      "time_label": "Hora (si se conoce)",
+      "tz_label": "Zona horaria",
+      "tz_opts": {
+        "Eastern (ET)": "Este (ET)",
+        "Central (CT)": "Central (CT)",
+        "Mountain (MT)": "Montaña (MT)",
+        "Pacific (PT)": "Pacífico (PT)",
+        "Alaska (AKT)": "Alaska (AKT)",
+        "Hawaii (HST)": "Hawái (HST)",
+        "UTC": "UTC",
+        "Other": "Otra"
+      },
+      "confidence_label": "Confianza en el horario",
+      "confidence_opts": {
+        "Exact": "Exacto",
+        "Approximate": "Aproximado",
+        "Estimated": "Estimado",
+        "Unknown": "Desconocido"
+      },
+      "location_precision_label": "Tu ubicación en el momento de la experiencia",
+      "location_precision_opts": {
+        "Country only": "Solo país",
+        "State or Province": "Estado o provincia",
+        "City": "Ciudad",
+        "Prefer not to say": "Prefiero no decir"
+      },
+      "country_label": "País",
+      "state_label": "Estado o provincia",
+      "city_label": "Ciudad",
+      "perceived_type_label": "¿La experiencia parecía referirse a un lugar específico?",
+      "perceived_type_opts": {
+        "Specific place": "Lugar específico",
+        "General region": "Región general",
+        "Symbolic or non-specific": "Simbólico o no específico",
+        "Unknown": "Desconocido"
+      },
+      "perceived_desc_label": "Describe ese lugar"
+    },
+    "event": {
+      "section_title": "Evento asociado",
+      "timeframe_label": "¿Tu experiencia sugirió un período de tiempo específico?",
+      "timeframe_opts": {
+        "Yes": "Sí",
+        "No": "No",
+        "Not sure": "No estoy seguro"
+      },
+      "timeframe_type_label": "¿Qué tipo de período?",
+      "timeframe_type_opts": {
+        "Specific date": "Fecha específica",
+        "Date range": "Rango de fechas",
+        "Month and year": "Mes y año",
+        "Season and year": "Estación y año",
+        "Relative window (e.g. within a week)": "Ventana relativa (p.ej. dentro de una semana)"
+      },
+      "occurred_label": "¿Ha ocurrido un evento relacionado?",
+      "occurred_opts": {
+        "Yes": "Sí",
+        "No": "No",
+        "Not sure": "No estoy seguro"
+      },
+      "event_desc_label": "Describe el evento",
+      "event_desc_placeholder": "¿Qué ocurrió? Sin nombres ni información identificable.",
+      "event_cat_label": "Categoría del evento",
+      "event_cat_opts": {
+        "Geophysical (earthquake, flood, tsunami, volcanic)": "Geofísico (terremoto, inundación, tsunami, volcánico)",
+        "Infrastructure / technological": "Infraestructura / tecnológico",
+        "Human-social / political": "Humano-social / político",
+        "Personal": "Personal",
+        "Other": "Otro"
+      },
+      "event_date_label": "Fecha del evento (si se conoce)",
+      "event_time_label": "Hora del evento (si se conoce)",
+      "event_tz_label": "Zona horaria del evento",
+      "event_location_label": "Ubicación del evento (si se conoce)",
+      "anticipated_label": "¿Estaba el evento anticipado o previsto públicamente?",
+      "anticipated_opts": {
+        "Yes": "Sí",
+        "No": "No",
+        "Not sure": "No estoy seguro"
+      },
+      "impact_label": "¿Qué tipo de impacto sugería tu experiencia? (Selecciona todo lo que aplique)",
+      "impact_opts": {
+        "Ground shaking / earthquake": "Terremoto / sacudida",
+        "Flooding": "Inundación",
+        "Tsunami": "Tsunami",
+        "Volcanic activity": "Actividad volcánica",
+        "Wildfire": "Incendio forestal",
+        "Explosion": "Explosión",
+        "Aircraft incident": "Incidente aéreo",
+        "Infrastructure failure": "Falla de infraestructura",
+        "Mass casualty event": "Evento de bajas masivas",
+        "Political violence": "Violencia política",
+        "Death of individual": "Muerte individual",
+        "Economic disruption": "Perturbación económica",
+        "Environmental contamination": "Contaminación ambiental",
+        "Symbolic / unclear": "Simbólico / poco claro",
+        "Other": "Otro"
+      },
+      "scale_label": "¿Qué escala parecía involucrar la experiencia?",
+      "scale_opts": {
+        "Individual": "Individual",
+        "Small group": "Grupo pequeño",
+        "Building or local": "Edificio o local",
+        "City": "Ciudad",
+        "Regional": "Regional",
+        "National": "Nacional",
+        "International": "Internacional",
+        "Global": "Global",
+        "Unknown": "Desconocido"
+      }
+    },
+    "verification": {
+      "section_title": "Verificación y documentación",
+      "told_label": "¿Le contaste a alguien sobre esta experiencia?",
+      "told_opts": {
+        "Yes": "Sí",
+        "No": "No"
+      },
+      "shared_label": "¿Compartiste información sobre tu experiencia con otros antes de que ocurriera algún evento relacionado?",
+      "shared_opts": {
+        "Yes": "Sí",
+        "No": "No",
+        "Not applicable": "No aplica"
+      },
+      "has_doc_label": "¿Tienes documentación creada antes de que ocurriera algún evento relacionado?",
+      "has_doc_opts": {
+        "Yes": "Sí",
+        "No": "No"
+      },
+      "doc_types_label": "¿Qué tipo de documentación? (Selecciona todo lo que aplique)",
+      "doc_types_opts": {
+        "Journal or diary": "Diario",
+        "Email": "Correo electrónico",
+        "Text message": "Mensaje de texto",
+        "Social media post": "Publicación en redes sociales",
+        "Audio or video recording": "Grabación de audio o video",
+        "Other": "Otro"
+      },
+      "reason_label": "¿Por qué envías esta experiencia? (opcional)"
+    },
+    "demographics": {
+      "section_title": "Sobre ti",
+      "section_sub": "Todo opcional",
+      "age_label": "Edad",
+      "education_label": "Años de educación formal (ej. 16 = licenciatura)",
+      "gender_label": "Género",
+      "gender_opts": {
+        "Female": "Femenino",
+        "Male": "Masculino",
+        "Non-binary": "No binario",
+        "Prefer to self-describe": "Prefiero autodescribirme",
+        "Prefer not to say": "Prefiero no decir"
+      },
+      "country_label": "País de residencia",
+      "state_label": "Estado (si es EE.UU.)",
+      "media_label": "¿Aceptas que tu experiencia se use de forma anónima en materiales educativos?",
+      "media_opts": {
+        "Yes": "Sí",
+        "No": "No"
+      }
+    },
     "error_consent": "Se requiere consentimiento para enviar.",
     "error_narrative": "Por favor proporciona una descripción de al menos 20 caracteres.",
     "error_generic": "Error al enviar. Por favor inténtalo de nuevo."
   },
   "success": {
-    "your_code": "Tu código de respuesta", "timestamped": "Sellado el", "verified": "Verificado RFC 3161 · FreeTSA.org",
-    "submission_id": "ID de envío", "qr_label": "Prueba criptográfica — escanea para guardar",
-    "qr_hint": "Este código QR contiene tu código de respuesta y marca de tiempo RFC 3161. Escanéalo con la cámara de tu teléfono para guardar un registro de prueba portátil.",
-    "ack_required": "Acción requerida antes de continuar", "ack_done": "Código de respuesta guardado",
-    "ack_label": "He guardado mi código de respuesta tomando una captura de pantalla, escaneando el código QR o escribiéndolo. Entiendo que sin este código no puedo vincular un evento futuro a este envío.",
-    "thank_you": "Gracias.", "sub": "Gracias por compartir tu experiencia con The Synexis Project. Este tipo de contribución es lo que hace posible la investigación seria sobre precognición.",
-    "anonymous": "Tu envío es completamente anónimo.", "return_home": "Volver al inicio", "submit_followup": "Enviar seguimiento"
+    "your_code": "Tu código de respuesta",
+    "timestamped": "Sellado el",
+    "verified": "Verificado RFC 3161 · FreeTSA.org",
+    "submission_id": "ID de envío",
+    "qr_label": "Prueba criptográfica — escanea para guardar",
+    "qr_hint": "Este código QR contiene tu código de respuesta y marca de tiempo RFC 3161. Escanéalo con la cámara de tu teléfono.",
+    "ack_required": "Acción requerida antes de continuar",
+    "ack_done": "Código de respuesta guardado",
+    "ack_label": "He guardado mi código de respuesta. Entiendo que sin este código no puedo vincular un evento futuro a este envío.",
+    "thank_you": "Gracias.",
+    "sub": "Gracias por compartir tu experiencia con The Synexis Project.",
+    "anonymous": "Tu envío es completamente anónimo.",
+    "return_home": "Volver al inicio",
+    "submit_followup": "Enviar seguimiento"
   },
   "followup": {
-    "title": "Enviar un seguimiento", "sub": "Si ha ocurrido un evento relacionado, vincúlalo a tu envío original usando tu código de respuesta.",
-    "code_label": "Código de respuesta", "code_placeholder": "FM-AAAAMM-XXXX",
-    "verify": "Verificar código", "verifying": "Verificando...", "error_code": "Código de respuesta no encontrado. Por favor verifica e inténtalo de nuevo.",
-    "verified_label": "Código verificado · Envío original:", "submit": "Enviar seguimiento", "submitting": "Enviando...",
-    "recorded": "Seguimiento registrado.", "recorded_sub": "Tu seguimiento ha sido sellado con una marca de tiempo. La cadena de procedencia T1 a T2 está completa."
+    "title": "Enviar un seguimiento",
+    "sub": "Si ha ocurrido un evento relacionado, vincúlalo a tu envío original usando tu código de respuesta.",
+    "code_label": "Código de respuesta",
+    "code_placeholder": "FM-AAAAMM-XXXX",
+    "verify": "Verificar código",
+    "verifying": "Verificando...",
+    "error_code": "Código de respuesta no encontrado.",
+    "verified_label": "Código verificado · Envío original:",
+    "submit": "Enviar seguimiento",
+    "submitting": "Enviando...",
+    "recorded": "Seguimiento registrado.",
+    "recorded_sub": "Tu seguimiento ha sido sellado. La cadena T1 a T2 está completa."
   },
-  "footer": { "copy": "The Synexis Project · Foremark es una iniciativa de Synexis Project" }
+  "footer": {
+    "copy": "The Synexis Project · Foremark es una iniciativa de Synexis Project"
+  }
 }

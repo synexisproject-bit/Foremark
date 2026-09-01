@@ -38,7 +38,7 @@ export default function Contact() {
           <h1 className="form-page__title">Contact</h1>
           <p className="form-page__sub">
             Questions, research inquiries, collaboration proposals, or general feedback.
-            You can also reach us directly at <a href="mailto:research@synexisproject.org" style={{ color: 'var(--violet)' }}>research@synexisproject.org</a>.
+            You can also reach us directly at <a href="mailto:synexisproject@gmail.com" style={{ color: 'var(--violet)' }}>synexisproject@gmail.com</a>.
           </p>
         </div>
 

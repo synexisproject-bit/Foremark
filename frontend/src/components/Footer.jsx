@@ -8,7 +8,7 @@ export default function Footer() {
           </p>
           <div className="footer__links">
             <a href="https://synexisproject.org" target="_blank" rel="noreferrer">synexisproject.org</a>
-            <a href="mailto:research@synexisproject.org">Contact</a>
+            <a href="mailto:synexisproject@gmail.com">Contact</a>
             <a href="https://osf.io/8hvf6" target="_blank" rel="noreferrer">OSF</a>
           </div>
         </div>

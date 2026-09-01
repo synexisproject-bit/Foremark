@@ -9,8 +9,8 @@
   --gold-dim:#8a6f2e;
   --violet:  #8b7cf8;
   --white:   #f0ede6;
-  --grey:    #6b6b7a;
-  --grey-lt: #9b9baa;
+  --grey:    #9898aa;
+  --grey-lt: #c8c8d8;
   --error:   #e05c5c;
   --success: #4ecdc4;
 
@@ -21,7 +21,7 @@
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-html { font-size: 16px; scroll-behavior: smooth; }
+html { font-size: 20px; scroll-behavior: smooth; }
 
 body {
   background: var(--black);
@@ -134,7 +134,7 @@ button {
 }
 .header__logo {
   font-family: var(--font-display);
-  font-size: 1.4rem;
+  font-size: 1.2rem;
   font-weight: 400;
   color: var(--white);
   letter-spacing: 0.02em;
@@ -142,8 +142,10 @@ button {
 .header__logo span { color: var(--gold); }
 .header__nav {
   display: flex;
-  gap: 2rem;
+  gap: 1rem;
   align-items: center;
+  font-size: 13px;
+  white-space: nowrap;
 }
 .header__nav a {
   font-size: 0.85rem;
@@ -167,7 +169,7 @@ button {
 }
 .hero__before {
   font-family: var(--font-display);
-  font-size: clamp(5rem, 14vw, 9rem);
+  font-size: clamp(3.5rem, 10vw, 6rem);
   font-weight: 300;
   line-height: 1;
   color: var(--white);
@@ -192,7 +194,7 @@ button {
 }
 .hero__sub {
   font-family: var(--font-display);
-  font-size: 1.3rem;
+  font-size: clamp(1.4rem, 3vw, 2rem);
   font-weight: 300;
   font-style: italic;
   color: var(--grey-lt);
@@ -539,3 +541,20 @@ button {
 /* ── Safe area for notched phones ── */
 .header { padding-left: max(1.5rem, env(safe-area-inset-left)); padding-right: max(1.5rem, env(safe-area-inset-right)); }
 .footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
+
+/* ── Language picker mobile ── */
+.header__lang-mobile {
+  display: none;
+}
+@media (max-width: 600px) {
+  .header__lang-mobile {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.2rem;
+  }
+  .header__inner {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+}

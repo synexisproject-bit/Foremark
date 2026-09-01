@@ -3,10 +3,10 @@ import { Link } from 'react-router-dom'
 const faqs = [
   { section: "About Foremark", items: [
     { q: "What is Foremark?", a: "Foremark is a structured archive for recording precognitive and anticipatory experiences, dreams, waking visions, somatic impressions, emotional foreknowledge, and other pre-event perceptions, before any associated real-world event is publicly known. Every submission is automatically timestamped using RFC 3161 at the exact moment of submission, creating a verifiable third-party-certified record that your experience was documented before any related event occurred." },
-    { q: "Who created Foremark?", a: "Foremark is a research initiative of The Synexis Project, an independent nonprofit research umbrella founded by Joseph C. Tulloss. It operates as a data collection instrument for Project Sentinel, a geophysical hazard precognition research program. The Synexis Project is a member of the IRVA Research Unit (IRU)." },
-    { q: "How does Foremark relate to IONS NEXA?", a: "The Institute of Noetic Sciences (IONS) operates the Noetic EXperiences Archive (NEXA), led by Principal Investigator Helane Wahbeh, ND, MCR. Foremark follows the NEXA 2.0 Precognitive / Anticipatory field specification closely, ensuring compatibility with the IONS archive for potential future research collaboration. Foremark extends NEXA by adding cryptographic timestamping and a human review queue. The Synexis Project has access to the IONS NEXA dataset and is actively exploring a formal data-sharing relationship with IONS." },
-    { q: "Is Foremark affiliated with IONS?", a: "Foremark is not an official IONS product. It is an independent instrument developed by The Synexis Project that follows IONS NEXA field specifications and maintains compatibility with IONS research standards. Any future data-sharing arrangement with IONS would be formalized through a separate agreement." },
-    { q: "What is Project Sentinel?", a: "Project Sentinel is The Synexis Project core research initiative investigating whether precognitive and anticipatory human experiences can serve as early indicators of geophysical hazard events such as earthquakes, tsunamis, and volcanic activity. It uses Global Consciousness Project (GCP) infrastructure alongside structured human experience submissions collected through Foremark." },
+    { q: "Who created Foremark?", a: "Foremark is a research initiative of The Synexis Project, an independent nonprofit research umbrella founded by Joseph C. Tulloss. It operates as a research oriented data intake instrument adjacent to Project Sentinel, a translational research initiative investigating whether a broad spectrum of environmental data, advanced pattern analysis, signal convergence detection, and anomalous cognition can enhance risk awareness and provide deeper insight into potential early indicators of major geophysical hazards." },
+
+
+    { q: "What is Project Sentinel?", a: "Project Sentinel is The Synexis Project core research initiative investigating whether precognitive and anticipatory human experiences can serve as early indicators of geophysical hazard events such as earthquakes, tsunamis, and volcanic activity. It researches using objective environmental data alongside structured human experience submissions collected through Foremark." },
   ]},
   { section: "What you can submit", items: [
     { q: "What kinds of experiences can I submit?", a: "Foremark accepts any precognitive or anticipatory experience regardless of how it manifested, including dreams, waking visions, auditory impressions, bodily sensations, emotional foreknowledge, symbolic imagery, and impressions received during structured practices such as remote viewing or meditation. The defining characteristic is temporal: the experience arrived before any confirming event was publicly known." },
@@ -23,7 +23,7 @@ const faqs = [
   ]},
   { section: "Privacy and data", items: [
     { q: "Is my submission anonymous?", a: "Yes. Foremark does not require an account, name, or email address. Your response code is the only identifier linking you to your submission. Demographic information is optional and used only for aggregate research reporting." },
-    { q: "What happens to my data?", a: "Your data is kept indefinitely for research by The Synexis Project. Anonymous data may be shared with research partners. No personally identifying information will be included in any shared dataset. You may request removal at any time by contacting research@synexisproject.org with your response code." },
+    { q: "What happens to my data?", a: "Your data is kept indefinitely for research by The Synexis Project. Anonymous data may be shared with research partners. No personally identifying information will be included in any shared dataset. You may request removal at any time by contacting synexisproject@gmail.com with your response code." },
     { q: "Will my experience appear in publications?", a: "Individual experiences will not be published in identifiable form. Aggregated, anonymized data may appear in research manuscripts or public reports. If you consent to anonymous use in educational materials, your experience may be quoted with all identifying details removed." },
   ]},
   { section: "Participation", items: [
@@ -32,7 +32,7 @@ const faqs = [
     { q: "Can I submit more than one experience?", a: "Yes. Each submission is a separate entry with its own response code. Please submit one experience per entry." },
     { q: "Is there any compensation?", a: "No. Participation is entirely voluntary with no financial compensation." },
     { q: "Is this a crisis support service?", a: "No. Foremark is a scientific research archive. If you are experiencing a mental health crisis, please contact the 988 Suicide and Crisis Lifeline (call or text 988 in the US) or your local emergency services." },
-    { q: "I have a question not answered here.", a: "Contact us at research@synexisproject.org. We read every message." },
+    { q: "I have a question not answered here.", a: "Contact us at synexisproject@gmail.com. We read every message." },
   ]},
 ]
 
@@ -70,15 +70,12 @@ export default function About() {
               </p>
               <p style={{ color: 'var(--grey-lt)', lineHeight: 1.8, marginBottom: '1rem', fontSize: '0.95rem' }}>
                 They include precognitive dreams, waking visions, emotional foreknowledge,
-                mind-to-mind communication, and other anomalous perceptions. The Institute of
-                Noetic Sciences (IONS) has been systematically collecting these experiences
-                through the Noetic EXperiences Archive (NEXA) under the direction of
-                Dr. Helane Wahbeh.
+                mind-to-mind communication, and other remarkable perceptions. Leading research institutions have been systematically collecting and studying these experiences, building a growing body of evidence that they deserve serious scientific attention.
               </p>
               <p style={{ color: 'var(--grey-lt)', lineHeight: 1.8, fontSize: '0.95rem' }}>
                 Foremark focuses specifically on the <em style={{ color: 'var(--white)' }}>precognitive and anticipatory</em> subset
-                and adds cryptographic pre-event proof, a layer that standard archives have
-                not previously provided.
+                and adds cryptographic pre-event proof, a capability that existing collection efforts
+                have not previously provided.
               </p>
             </div>
             <div>
@@ -95,7 +92,7 @@ export default function About() {
               <p style={{ color: 'var(--grey-lt)', lineHeight: 1.8, marginBottom: '1.5rem', fontSize: '0.95rem' }}>
                 Project Sentinel uses a multi-modal approach: structured human experience
                 submissions collected through Foremark, combined with continuous monitoring
-                of the Global Consciousness Project (GCP) data stream and geophysical
+                of objective environmental data streams and geophysical
                 correlation analysis in Google BigQuery.
               </p>
               <a href="https://synexisproject.org" target="_blank" rel="noreferrer"

@@ -1,34 +1,301 @@
 {
-  "nav": { "record": "Catat Pengalaman", "followup": "Kirim Tindak Lanjut", "about": "Tentang", "contact": "Kontak" },
-  "hero": { "eyebrow": "Foremark · The Synexis Project", "tagline": "Catat persepsimu sebelum dunia mengonfirmasinya." },
+  "nav": {
+    "record": "Catat",
+    "followup": "Tindak Lanjut",
+    "about": "Tentang",
+    "contact": "Kontak"
+  },
+  "hero": {
+    "eyebrow": "Foremark · The Synexis Project",
+    "tagline": "Catat persepsimu sebelum dunia mengonfirmasinya."
+  },
   "submit": {
     "title": "Catat pengalaman",
     "sub": "Semua kiriman menerima stempel waktu kriptografi sebelum ditinjau.",
-    "steps": ["Persetujuan", "Pengalaman", "Waktu", "Kejadian", "Verifikasi", "Tentang kamu"],
-    "continue": "Lanjutkan", "back": "Kembali", "submit": "Kirim pengalaman", "submitting": "Mengirim...",
-    "narrative_label": "Tolong ceritakan pengalamanmu dengan detail sebanyak mungkin.",
-    "narrative_hint": "Sertakan gambaran, emosi, detail indrawi, dan apa pun yang terasa penting. Jangan sertakan nama, alamat, atau informasi yang dapat mengidentifikasi seseorang.",
-    "narrative_placeholder": "Ceritakan apa yang kamu alami...",
-    "consent_checkbox": "Saya telah membaca dan memahami formulir persetujuan ini dan setuju untuk berpartisipasi dalam Arsip Pengalaman Prekognitif Foremark.",
+    "steps": [
+      "Persetujuan",
+      "Pengalaman",
+      "Waktu & Tempat",
+      "Kejadian",
+      "Verifikasi",
+      "Tentang kamu"
+    ],
+    "continue": "Lanjutkan",
+    "back": "Kembali",
+    "submit": "Kirim pengalaman",
+    "submitting": "Mengirim...",
+    "consent": {
+      "section_title": "Persetujuan dan partisipasi",
+      "study_title": "Arsip Pengalaman Prekognitif Foremark",
+      "pi": "Joseph C. Tulloss, The Synexis Project",
+      "purpose_heading": "Tujuan",
+      "purpose_text": "Penelitian ini mengumpulkan pengalaman antisipatif, termasuk mimpi, visi saat terjaga, kesan somatik, dan firasat emosional, untuk mendukung penelitian ilmiah tentang prekognisi manusia. Anda harus berusia 18 tahun atau lebih untuk berpartisipasi.",
+      "procedures_heading": "Prosedur",
+      "procedures_text": "Partisipasi Anda akan memakan waktu sekitar 10 hingga 15 menit. Anda akan memilih kategori yang paling menggambarkan pengalaman Anda, lalu menggambarkannya dengan kata-kata Anda sendiri.",
+      "procedures_note": "Jika Anda tidak menyertakan informasi yang dapat mengidentifikasi dalam respons Anda, kiriman Anda akan sepenuhnya anonim.",
+      "timestamp_heading": "Stempel Waktu Kriptografi",
+      "timestamp_text": "Semua kiriman menerima stempel waktu RFC 3161 dari otoritas tepercaya saat diterima, sebelum ada ulasan. Ini menetapkan catatan yang dapat diverifikasi bahwa kiriman Anda ada sebelum kejadian terkait diketahui publik.",
+      "data_heading": "Apa yang Akan Terjadi pada Data?",
+      "data_text": "Data Anda akan disimpan tanpa batas waktu untuk penelitian oleh The Synexis Project. Data anonim dapat dibagikan kepada mitra penelitian.",
+      "confidentiality_heading": "Kerahasiaan",
+      "confidentiality_text": "Informasi Anda akan disimpan dalam sistem terenkripsi dengan kontrol akses.",
+      "risks_heading": "Risiko",
+      "risks_text": "Risikonya minimal. Risiko utama adalah kemungkinan minimal kehilangan kerahasiaan.",
+      "benefits_heading": "Manfaat",
+      "benefits_text": "Kontribusi Anda dapat membantu memajukan pemahaman ilmiah tentang fenomena prekognitif.",
+      "costs_heading": "Biaya",
+      "costs_text": "Tidak ada biaya untuk berpartisipasi.",
+      "data_use_heading": "Penggunaan Data",
+      "data_use_text": "Dengan menyetujui untuk berpartisipasi, Anda mengakui bahwa The Synexis Project dapat menggunakan data anonim Anda secara legal untuk penelitian masa depan.",
+      "participation_heading": "Partisipasi",
+      "participation_text": "Partisipasi sepenuhnya sukarela. Anda dapat mengundurkan diri kapan saja dengan menghubungi synexisproject@gmail.com dengan kode respons Anda.",
+      "checkbox": "Saya telah membaca dan memahami formulir persetujuan ini dan setuju untuk berpartisipasi dalam Arsip Pengalaman Prekognitif Foremark."
+    },
+    "experience": {
+      "section_title": "Pengalaman kamu",
+      "narrative_label": "Tolong ceritakan pengalamanmu dengan detail sebanyak mungkin.",
+      "narrative_hint": "Sertakan gambaran, emosi, detail indrawi. Jangan sertakan nama, alamat, atau informasi yang dapat mengidentifikasi.",
+      "narrative_placeholder": "Ceritakan apa yang kamu alami...",
+      "manifest_label": "Bagaimana pengalaman ini termanifestasi? (Pilih semua yang berlaku)",
+      "manifest_opts": {
+        "Dream": "Mimpi",
+        "Waking vision": "Visi saat terjaga",
+        "Auditory impression": "Kesan auditori",
+        "Bodily sensation": "Sensasi tubuh",
+        "Emotional foreknowledge": "Firasat emosional",
+        "Symbolic imagery": "Citra simbolis",
+        "Remote viewing / structured practice": "Remote viewing / praktik terstruktur",
+        "Other": "Lainnya"
+      },
+      "intensity_label": "Intensitas pengalaman",
+      "intensity_hint": "1 = minimal, 5 = luar biasa",
+      "concrete_label": "Konkret vs. simbolis",
+      "concrete_hint": "1 = murni simbolis, 5 = sepenuhnya konkret",
+      "certainty_label": "Keyakinan saat itu",
+      "certainty_hint": "1 = tidak sama sekali, 5 = sepenuhnya yakin",
+      "impact_label": "Bagaimana pengalaman ini memengaruhi hidupmu?",
+      "min_negative": "Sangat negatif",
+      "max_positive": "Sangat positif",
+      "min_minimal": "Minimal",
+      "max_overwhelming": "Luar biasa",
+      "min_symbolic": "Murni simbolis",
+      "max_concrete": "Sepenuhnya konkret",
+      "min_uncertain": "Tidak yakin",
+      "max_certain": "Sepenuhnya yakin",
+      "consciousness_label": "Keadaan kesadaran saat pengalaman terjadi",
+      "consciousness_opts": {
+        "Normal waking": "Kesadaran terjaga normal",
+        "Light sleep": "Tidur ringan / mengantuk",
+        "Lucid dream": "Mimpi lucid",
+        "Non-lucid dream": "Mimpi biasa",
+        "Hypnagogia": "Hipnagogia (saat tertidur)",
+        "Hypnopompia": "Hipnopompia (saat bangun)",
+        "Sleep paralysis": "Kelumpuhan tidur",
+        "OBE": "Pengalaman di luar tubuh (OBE)",
+        "Meditation": "Meditasi / perhatian terfokus",
+        "Deep relaxation": "Relaksasi mendalam",
+        "Other": "Lainnya / tidak jelas"
+      }
+    },
+    "timing": {
+      "section_title": "Kapan dan di mana",
+      "date_label": "Tanggal pengalaman",
+      "time_label": "Waktu (jika diketahui)",
+      "tz_label": "Zona waktu",
+      "tz_opts": {
+        "Eastern (ET)": "Timur (ET)",
+        "Central (CT)": "Tengah (CT)",
+        "Mountain (MT)": "Pegunungan (MT)",
+        "Pacific (PT)": "Pasifik (PT)",
+        "Alaska (AKT)": "Alaska (AKT)",
+        "Hawaii (HST)": "Hawaii (HST)",
+        "UTC": "UTC",
+        "Other": "Lainnya"
+      },
+      "confidence_label": "Kepercayaan tentang waktu",
+      "confidence_opts": {
+        "Exact": "Tepat",
+        "Approximate": "Perkiraan",
+        "Estimated": "Estimasi",
+        "Unknown": "Tidak diketahui"
+      },
+      "location_precision_label": "Lokasimu saat pengalaman terjadi",
+      "location_precision_opts": {
+        "Country only": "Negara saja",
+        "State or Province": "Negara bagian / provinsi",
+        "City": "Kota",
+        "Prefer not to say": "Tidak ingin menyebutkan"
+      },
+      "country_label": "Negara",
+      "state_label": "Negara bagian / provinsi",
+      "city_label": "Kota",
+      "perceived_type_label": "Apakah pengalaman tampaknya merujuk pada lokasi tertentu?",
+      "perceived_type_opts": {
+        "Specific place": "Tempat tertentu",
+        "General region": "Wilayah umum",
+        "Symbolic or non-specific": "Simbolis atau tidak spesifik",
+        "Unknown": "Tidak diketahui"
+      },
+      "perceived_desc_label": "Gambarkan lokasi tersebut"
+    },
+    "event": {
+      "section_title": "Kejadian terkait",
+      "timeframe_label": "Apakah pengalamanmu menunjukkan kerangka waktu tertentu?",
+      "timeframe_opts": {
+        "Yes": "Ya",
+        "No": "Tidak",
+        "Not sure": "Tidak yakin"
+      },
+      "timeframe_type_label": "Jenis kerangka waktu?",
+      "timeframe_type_opts": {
+        "Specific date": "Tanggal tertentu",
+        "Date range": "Rentang tanggal",
+        "Month and year": "Bulan dan tahun",
+        "Season and year": "Musim dan tahun",
+        "Relative window (e.g. within a week)": "Jendela relatif (mis. dalam seminggu)"
+      },
+      "occurred_label": "Apakah kejadian terkait telah terjadi?",
+      "occurred_opts": {
+        "Yes": "Ya",
+        "No": "Tidak",
+        "Not sure": "Tidak yakin"
+      },
+      "event_desc_label": "Gambarkan kejadiannya",
+      "event_desc_placeholder": "Apa yang terjadi? Tanpa nama atau informasi yang mengidentifikasi.",
+      "event_cat_label": "Kategori kejadian",
+      "event_cat_opts": {
+        "Geophysical (earthquake, flood, tsunami, volcanic)": "Geofisik (gempa, banjir, tsunami, vulkanik)",
+        "Infrastructure / technological": "Infrastruktur / teknologi",
+        "Human-social / political": "Sosial-politik",
+        "Personal": "Pribadi",
+        "Other": "Lainnya"
+      },
+      "event_date_label": "Tanggal kejadian (jika diketahui)",
+      "event_time_label": "Waktu kejadian (jika diketahui)",
+      "event_tz_label": "Zona waktu kejadian",
+      "event_location_label": "Lokasi kejadian (jika diketahui)",
+      "anticipated_label": "Apakah kejadian tersebut sudah diantisipasi atau diprakirakan?",
+      "anticipated_opts": {
+        "Yes": "Ya",
+        "No": "Tidak",
+        "Not sure": "Tidak yakin"
+      },
+      "impact_label": "Dampak apa yang disarankan pengalamanmu? (Pilih semua yang berlaku)",
+      "impact_opts": {
+        "Ground shaking / earthquake": "Gempa bumi",
+        "Flooding": "Banjir",
+        "Tsunami": "Tsunami",
+        "Volcanic activity": "Aktivitas vulkanik",
+        "Wildfire": "Kebakaran hutan",
+        "Explosion": "Ledakan",
+        "Aircraft incident": "Insiden pesawat",
+        "Infrastructure failure": "Kegagalan infrastruktur",
+        "Mass casualty event": "Korban massal",
+        "Political violence": "Kekerasan politik",
+        "Death of individual": "Kematian individu",
+        "Economic disruption": "Gangguan ekonomi",
+        "Environmental contamination": "Kontaminasi lingkungan",
+        "Symbolic / unclear": "Simbolis / tidak jelas",
+        "Other": "Lainnya"
+      },
+      "scale_label": "Skala yang tampaknya terlibat",
+      "scale_opts": {
+        "Individual": "Individu",
+        "Small group": "Kelompok kecil",
+        "Building or local": "Gedung / lokal",
+        "City": "Kota",
+        "Regional": "Regional",
+        "National": "Nasional",
+        "International": "Internasional",
+        "Global": "Global",
+        "Unknown": "Tidak diketahui"
+      }
+    },
+    "verification": {
+      "section_title": "Verifikasi dan dokumentasi",
+      "told_label": "Apakah kamu menceritakan pengalaman ini kepada orang lain?",
+      "told_opts": {
+        "Yes": "Ya",
+        "No": "Tidak"
+      },
+      "shared_label": "Apakah kamu berbagi informasi sebelum kejadian terkait terjadi?",
+      "shared_opts": {
+        "Yes": "Ya",
+        "No": "Tidak",
+        "Not applicable": "Tidak berlaku"
+      },
+      "has_doc_label": "Apakah kamu memiliki dokumentasi yang dibuat sebelum kejadian terkait?",
+      "has_doc_opts": {
+        "Yes": "Ya",
+        "No": "Tidak"
+      },
+      "doc_types_label": "Jenis dokumentasi? (Pilih semua yang berlaku)",
+      "doc_types_opts": {
+        "Journal or diary": "Jurnal / buku harian",
+        "Email": "Email",
+        "Text message": "Pesan teks",
+        "Social media post": "Postingan media sosial",
+        "Audio or video recording": "Rekaman audio/video",
+        "Other": "Lainnya"
+      },
+      "reason_label": "Mengapa kamu mengirimkan pengalaman ini? (opsional)"
+    },
+    "demographics": {
+      "section_title": "Tentang kamu",
+      "section_sub": "Semua opsional",
+      "age_label": "Usia",
+      "education_label": "Tahun pendidikan formal (mis. 16 = sarjana)",
+      "gender_label": "Jenis kelamin",
+      "gender_opts": {
+        "Female": "Perempuan",
+        "Male": "Laki-laki",
+        "Non-binary": "Non-biner",
+        "Prefer to self-describe": "Lebih suka mendeskripsikan sendiri",
+        "Prefer not to say": "Tidak ingin menyebutkan"
+      },
+      "country_label": "Negara tempat tinggal",
+      "state_label": "Negara bagian (jika AS)",
+      "media_label": "Apakah kamu setuju untuk mengizinkan pengalamanmu digunakan secara anonim dalam materi pendidikan?",
+      "media_opts": {
+        "Yes": "Ya",
+        "No": "Tidak"
+      }
+    },
     "error_consent": "Persetujuan diperlukan untuk mengirim.",
     "error_narrative": "Harap berikan deskripsi minimal 20 karakter.",
     "error_generic": "Pengiriman gagal. Silakan coba lagi."
   },
   "success": {
-    "your_code": "Kode respons kamu", "timestamped": "Distempel pada", "verified": "Terverifikasi RFC 3161 · FreeTSA.org",
-    "submission_id": "ID kiriman", "qr_label": "Bukti kriptografi — pindai untuk menyimpan",
-    "qr_hint": "Kode QR ini berisi kode respons dan stempel waktu RFC 3161 kamu. Pindai dengan kamera ponselmu untuk menyimpan catatan bukti yang portabel.",
-    "ack_required": "Tindakan diperlukan sebelum melanjutkan", "ack_done": "Kode respons tersimpan",
-    "ack_label": "Saya telah menyimpan kode respons saya dengan mengambil tangkapan layar, memindai kode QR, atau menuliskannya. Saya memahami bahwa tanpa kode ini saya tidak dapat menghubungkan kejadian masa depan dengan kiriman ini.",
-    "thank_you": "Terima kasih.", "sub": "Terima kasih telah berbagi pengalamanmu dengan The Synexis Project. Kontribusi seperti ini membuat penelitian prekognisi serius menjadi mungkin.",
-    "anonymous": "Kiriman kamu sepenuhnya anonim.", "return_home": "Kembali ke beranda", "submit_followup": "Kirim Tindak Lanjut"
+    "your_code": "Kode respons kamu",
+    "timestamped": "Distempel pada",
+    "verified": "Terverifikasi RFC 3161 · FreeTSA.org",
+    "submission_id": "ID kiriman",
+    "qr_label": "Bukti kriptografi — pindai untuk menyimpan",
+    "qr_hint": "Kode QR ini berisi kode respons dan stempel waktu RFC 3161 kamu.",
+    "ack_required": "Tindakan diperlukan sebelum melanjutkan",
+    "ack_done": "Kode respons tersimpan",
+    "ack_label": "Saya telah menyimpan kode respons saya. Saya memahami bahwa tanpa kode ini saya tidak dapat menghubungkan kejadian masa depan.",
+    "thank_you": "Terima kasih.",
+    "sub": "Terima kasih telah berbagi pengalamanmu dengan The Synexis Project.",
+    "anonymous": "Kiriman kamu sepenuhnya anonim.",
+    "return_home": "Kembali ke beranda",
+    "submit_followup": "Kirim Tindak Lanjut"
   },
   "followup": {
-    "title": "Kirim tindak lanjut", "sub": "Jika kejadian terkait telah terjadi, hubungkan ke kiriman asli kamu menggunakan kode respons.",
-    "code_label": "Kode respons", "code_placeholder": "FM-YYYYMM-XXXX",
-    "verify": "Verifikasi kode", "verifying": "Memverifikasi...", "error_code": "Kode respons tidak ditemukan. Harap periksa dan coba lagi.",
-    "verified_label": "Kode terverifikasi · Kiriman asli:", "submit": "Kirim tindak lanjut", "submitting": "Mengirim...",
-    "recorded": "Tindak lanjut tercatat.", "recorded_sub": "Tindak lanjutmu telah distempel waktu. Rantai provenance T1 ke T2 kini lengkap."
+    "title": "Kirim tindak lanjut",
+    "sub": "Jika kejadian terkait telah terjadi, hubungkan ke kiriman asli kamu menggunakan kode respons.",
+    "code_label": "Kode respons",
+    "code_placeholder": "FM-YYYYMM-XXXX",
+    "verify": "Verifikasi kode",
+    "verifying": "Memverifikasi...",
+    "error_code": "Kode respons tidak ditemukan.",
+    "verified_label": "Kode terverifikasi · Kiriman asli:",
+    "submit": "Kirim tindak lanjut",
+    "submitting": "Mengirim...",
+    "recorded": "Tindak lanjut tercatat.",
+    "recorded_sub": "Tindak lanjutmu telah distempel waktu. Rantai T1 ke T2 kini lengkap."
   },
-  "footer": { "copy": "The Synexis Project · Foremark adalah inisiatif Synexis Project" }
+  "footer": {
+    "copy": "The Synexis Project · Foremark adalah inisiatif Synexis Project"
+  }
 }
