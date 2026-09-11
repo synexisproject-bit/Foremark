@@ -69,10 +69,10 @@
       },
       "intensity_label": "Intensity ng karanasan",
       "intensity_hint": "1 = minimal, 5 = napakalaki",
-      "concrete_label": "Konkrete vs. simboliko",
+      "concrete_label": "Simboliko vs. konkrete",
       "concrete_hint": "1 = ganap na simboliko, 5 = ganap na konkrete",
-      "certainty_label": "Katiyakan sa oras na iyon",
-      "certainty_hint": "1 = wala, 5 = ganap na tiyak",
+      "certainty_label": "Katiyakan na ang karanasan ay mahalaga",
+      "certainty_hint": "1 = hindi sigurado, 5 = ganap na tiyak na ito ay mahalaga",
       "impact_label": "Paano nakaapekto ang karanasang ito sa iyong buhay?",
       "min_negative": "Napaka-negatibo",
       "max_positive": "Napaka-positibo",
@@ -95,7 +95,9 @@
         "Meditation": "Meditasyon / nakatuong atensyon",
         "Deep relaxation": "Malalim na relaxasyon",
         "Other": "Iba pa / hindi malinaw"
-      }
+      },
+      "recall_label": "Kumpiyansa sa iyong alaala",
+      "recall_hint": "1 = malabo o hindi malinaw, 5 = napaka-linaw at maliwanag na alaala"
     },
     "timing": {
       "section_title": "Kailan at saan",

@@ -8,6 +8,7 @@
   --gold:    #c9a84c;
   --gold-dim:#8a6f2e;
   --violet:  #8b7cf8;
+  --slate:   #3d5a8a;
   --white:   #f0ede6;
   --grey:    #9898aa;
   --grey-lt: #c8c8d8;
@@ -68,12 +69,12 @@ button {
 }
 
 .btn-primary {
-  background: var(--violet);
+  background: #3d5a8a;
   color: var(--white);
   padding: 0.85rem 2rem;
   letter-spacing: 0.04em;
 }
-.btn-primary:hover { background: #7a6ce0; }
+.btn-primary:hover { background: #4a6fa0; }
 .btn-primary:disabled { opacity: 0.4; cursor: not-allowed; }
 
 .btn-ghost {

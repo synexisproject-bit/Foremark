@@ -69,10 +69,10 @@
       },
       "intensity_label": "Intensitas pengalaman",
       "intensity_hint": "1 = minimal, 5 = luar biasa",
-      "concrete_label": "Konkret vs. simbolis",
+      "concrete_label": "Simbolis vs. konkret",
       "concrete_hint": "1 = murni simbolis, 5 = sepenuhnya konkret",
-      "certainty_label": "Keyakinan saat itu",
-      "certainty_hint": "1 = tidak sama sekali, 5 = sepenuhnya yakin",
+      "certainty_label": "Keyakinan bahwa pengalaman itu bermakna",
+      "certainty_hint": "1 = tidak yakin sama sekali, 5 = sepenuhnya yakin itu bermakna",
       "impact_label": "Bagaimana pengalaman ini memengaruhi hidupmu?",
       "min_negative": "Sangat negatif",
       "max_positive": "Sangat positif",
@@ -95,7 +95,9 @@
         "Meditation": "Meditasi / perhatian terfokus",
         "Deep relaxation": "Relaksasi mendalam",
         "Other": "Lainnya / tidak jelas"
-      }
+      },
+      "recall_label": "Kepercayaan pada ingatanmu",
+      "recall_hint": "1 = kabur atau tidak jelas, 5 = ingatan yang sangat jelas dan vivid"
     },
     "timing": {
       "section_title": "Kapan dan di mana",

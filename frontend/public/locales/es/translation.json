@@ -69,10 +69,10 @@
       },
       "intensity_label": "Intensidad de la experiencia",
       "intensity_hint": "1 = mínima, 5 = abrumadora",
-      "concrete_label": "Concreta vs. simbólica",
+      "concrete_label": "Simbólica vs. concreta",
       "concrete_hint": "1 = puramente simbólica, 5 = completamente concreta",
-      "certainty_label": "Certeza en el momento",
-      "certainty_hint": "1 = ninguna, 5 = completamente cierto",
+      "certainty_label": "Certeza de que la experiencia fue significativa",
+      "certainty_hint": "1 = nada seguro, 5 = completamente seguro de que fue significativa",
       "impact_label": "¿Cómo impactó esta experiencia en tu vida?",
       "min_negative": "Muy negativa",
       "max_positive": "Muy positiva",
@@ -95,7 +95,9 @@
         "Meditation": "Meditación / atención enfocada",
         "Deep relaxation": "Relajación profunda",
         "Other": "Otro / no claro"
-      }
+      },
+      "recall_label": "Confianza en tu recuerdo",
+      "recall_hint": "1 = vago o poco claro, 5 = recuerdo muy claro y vívido"
     },
     "timing": {
       "section_title": "Cuándo y dónde",

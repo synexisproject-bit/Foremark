@@ -17,6 +17,9 @@ export default function Landing() {
             <strong style={{ color: 'var(--white)', fontStyle: 'normal', display: 'block', textAlign: 'center' }}>before</strong>
             the world confirms them.
           </p>
+          <p style={{ fontFamily: 'var(--font-body)', fontSize: 'clamp(0.95rem, 2vw, 1.1rem)', color: 'var(--grey-lt)', maxWidth: '560px', margin: '1.5rem auto 0', lineHeight: 1.8, textAlign: 'center', fontStyle: 'normal' }}>
+            Foremark creates a timestamped record of dreams, visions, and anticipatory impressions. Submit your experience now. Return later to record what actually happened.
+          </p>
           <div className="hero__actions">
             <Link to="/submit" style={{ display: 'inline-block', padding: '0.85rem 2.5rem', borderRadius: '4px', background: 'var(--violet)', color: 'var(--white)', fontWeight: 500, letterSpacing: '0.04em' }}>
               Record an Experience

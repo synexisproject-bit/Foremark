@@ -69,10 +69,10 @@
       },
       "intensity_label": "体験の強度",
       "intensity_hint": "1 = 最小限、5 = 圧倒的",
-      "concrete_label": "具体的 vs 象徴的",
+      "concrete_label": "象徴的 vs 具体的",
       "concrete_hint": "1 = 完全に象徴的、5 = 完全に具体的",
-      "certainty_label": "体験時の確信度",
-      "certainty_hint": "1 = まったくない、5 = 完全に確信",
+      "certainty_label": "体験が意味のあるものだったという確信",
+      "certainty_hint": "1 = まったく確信なし、5 = 完全に確信していた",
       "impact_label": "この体験はあなたの人生にどのような影響を与えましたか？",
       "min_negative": "非常に否定的",
       "max_positive": "非常に肯定的",
@@ -95,7 +95,9 @@
         "Meditation": "瞑想・集中状態",
         "Deep relaxation": "深いリラックス状態",
         "Other": "その他・不明"
-      }
+      },
+      "recall_label": "記憶の明確さへの自信",
+      "recall_hint": "1 = 曖昧または不明瞭、5 = 非常に明確で鮮明な記憶"
     },
     "timing": {
       "section_title": "いつ・どこで",
